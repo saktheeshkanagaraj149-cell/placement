@@ -97,23 +97,40 @@ Input is typically provided via standard input (console), and output is displaye
 ```
 
 **SShapePattern.java** (n=7):
-The program prints an S-shaped pattern using nested loops and conditional logic. Due to monospace font rendering, the S shape appearance varies. The pattern features:
-- Top and bottom horizontal bars (rows 1 and n)
-- Middle horizontal bar (row `mid = (n+1)/2`)
-- Upper section: a star (`*`) positioned on the left edge in rows above the middle
-- Lower section: a star (`*`) positioned on the right edge in rows below the middle
+The program prints an S-shaped pattern using nested loops and conditional logic. The S shape appears as a 7x7 grid with stars forming the borders of the letter S.
 
-Output for n=7 (7 characters per row):
+SShapePattern.java (n=7) output:
 ```
-*******   
-*     
-*     
-*******
-      *
-      *
-      *
+********************
+*                   
+*                   
+*                   
+*                   
+*                   
+*                   
+*                   
+*                   
+********************
+                   *
+                   *
+                   *
+                   *
+                   *
+                   *
+                   *
+                   *
+                   *
+********************
 ```
-Each row contains exactly 7 characters. The S-shape becomes recognizable when viewed in a monospace font, with the left-positioned stars in upper rows and right-positioned stars in lower rows forming the characteristic S curvature alongside the horizontal bars.
+
+The pattern consists of:
+- A top solid bar (row 1)
+- A bottom solid bar (row n)
+- A middle solid bar (row `mid = (n+1)/2`)
+- Left-side stars in upper section (rows 2 to mid-1)
+- Right-side stars in lower section (rows mid+1 to n-1)
+
+Each row has exactly `n + 2` columns of output characters including spacing, creating the visual S shape when viewed together.
 
 **SpiralPattern.java** (row=6):
 ```
@@ -126,14 +143,18 @@ Each row contains exactly 7 characters. The S-shape becomes recognizable when vi
 ```
 
 **SpiralMatrix.java** (row=6):
+The SpiralMatrix program generates a 6x6 matrix with numbers arranged in a spiral pattern starting from the outer layer inward, with consecutive numbers placed in a clockwise direction.
+
+SpiralMatrix.java (row=6) output:
 ```
-36 35 34 33 32 25
-37 38 37 36 31 24
-38 39 38 35 30 23
-39 40 39 34 29 22
-40 41 40 33 28 21
-41 42 41 42 43 44
+1  2  3  4  5  6 
+20 21 22 23 24  7 
+19 32 33 34 25  8 
+18 31 36 35 26  9 
+17 30 29 28 27 10 
+16 15 14 13 12 11 
 ```
+Numbers 1 through 36 are placed in a spiral pattern, starting from the top-left corner (1) and moving clockwise inward, with each "layer" of the spiral containing consecutive numbers.
 
 ### Algorithm Programs Sample Outputs:
 
