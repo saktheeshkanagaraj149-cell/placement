@@ -2,10 +2,10 @@
 
 ## 📊 Repository Overview
 
-- **Total Programs**: 26 Java files
+- **Total Programs**: 27 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: Adam Number check with function
+- **Last Updated**: Prime number range finder
 
 ---
 
@@ -39,7 +39,7 @@ _Focus: Different types of loops and loop control statements_
 
 ---
 
-### **Day 3 - Advanced Patterns & Number Theory** (15 programs)
+### **Day 3 - Advanced Patterns & Number Theory** (17 programs)
 _Focus: Pattern printing, number theory, and complex algorithms_
 
 | # | Program | Key Concept | Track Progress |
@@ -52,18 +52,19 @@ _Focus: Pattern printing, number theory, and complex algorithms_
 | 14 | **EndlessEnergyMachine.java** | Alternative happy number program | ☐ |
 | 15 | **PrisonCells.java** | Prisoner's escape challenge (perfect squares) | ☐ |
 | 16 | **MonthlySavingsChallenge.java** | Monthly savings with daily increment calculation | ☐ |
-| 16 | **SecretNumberAuction.java** | Charity auction ticket with highest digit total | ☐ |
-| 17 | **MysteriousExhibitionCounter.java** | Digit sum transformation until single digit | ☐ |
-| 18 | **LockerCombination.java** | Largest/smallest digit extraction and combination | ☐ |
-| 19 | **NumericalIdentityCard.java** | Digit total divisibility check (Accepted/Rejected) | ☐ |
-| 20 | **ReverseNumber.java** | Reverses an integer input by the user | ☐ |
-| 21 | **PrimeNumberOptimized.java** | Prime number check with divisor printing and O(sqrt(n)) time complexity | ☐ |
-| 21.1 | **AdamNumber.java** | Adam number check using static function with return type and argument | ☐ |
-| 22 | **SpiralPattern.java** | Spiral number pattern using min of distances from edges | ☐ |
-| 23 | **SpiralMatrix.java** - Spiral matrix number pattern with layer-based calculation | ☐ |
-| 24 | **RightTriangle.java** - Right-angled triangle pattern (solid, left-aligned) | ☐ |
-| 25 | **HollowTriangle.java** - Hollow right triangle pattern (borders only) | ☐ |
-| 26 | **SShapePattern.java** - Letter S pattern using nested loops and conditional logic | ☐ |
+| 17 | **SecretNumberAuction.java** | Charity auction ticket with highest digit total | ☐ |
+| 18 | **MysteriousExhibitionCounter.java** | Digit sum transformation until single digit | ☐ |
+| 19 | **LockerCombination.java** | Largest/smallest digit extraction and combination | ☐ |
+| 20 | **NumericalIdentityCard.java** | Digit total divisibility check (Accepted/Rejected) | ☐ |
+| 21 | **ReverseNumber.java** | Reverses an integer input by the user | ☐ |
+| 22 | **PrimeNumberOptimized.java** | Prime number check with divisor printing and O(sqrt(n)) time complexity | ☐ |
+| 23 | **AdamNumber.java** | Adam number check using static function with return type and argument | ☐ |
+| 24 | **PrimeRange.java** | Find prime numbers between two range inputs | ☐ |
+| 25 | **SpiralPattern.java** | Spiral number pattern using min of distances from edges | ☐ |
+| 26 | **SpiralMatrix.java** - Spiral matrix number pattern with layer-based calculation | ☐ |
+| 26 | **RightTriangle.java** - Right-angled triangle pattern (solid, left-aligned) | ☐ |
+| 27 | **HollowTriangle.java** - Hollow right triangle pattern (borders only) | ☐ |
+| 28 | **SShapePattern.java** - Letter S pattern using nested loops and conditional logic | ☐ |
 
 **Day 3 Complete**: ☐
 
@@ -90,9 +91,9 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 |-----|----------|-----------|------------|
 | **Day 1** | 4 programs | ☐ / 4 | ___% |
 | **Day 2** | 4 programs | ☐ / 4 | ___% |
-| **Day 3** | 16 programs | ☐ / 16 | ___% |
+| **Day 3** | 17 programs | ☐ / 17 | ___% |
 | **Day 4** | 7 programs | ☐ / 7 | ___% |
-| **TOTAL** | **26 programs** | ☐ / **26** | ___% |
+| **TOTAL** | **27 programs** | ☐ / **27** | ___% |
 
 ---
 
@@ -109,7 +110,7 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 - MonthlySavingsChallenge.java, SecretNumberAuction.java
 - MysteriousExhibitionCounter.java, LockerCombination.java
 - NumericalIdentityCard.java, ReverseNumber.java
-- **PrimeNumberOptimized.java**, **AdamNumber.java** ← **Newly Added**
+- PrimeNumberOptimized.java, AdamNumber.java, PrimeRange.java
 
 ### **Pattern Printing**
 - LeftTriangle.java, RightTriangle.java, HollowTriangle.java
@@ -124,7 +125,7 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 ## 🏃‍♂️ How to Track Your Progress
 
 ### **Method 1: Checkbox Tracking**
-Use the checkboxes (☐) in the table above to mark each program as completed.
+Use the checkboxes (☐) in the tables above to mark each program as completed.
 
 ### **Method 2: Git Commit History**
 Check your commit history:
@@ -139,9 +140,9 @@ Run each program and verify the output matches the sample outputs in the README.
 ### **Method 4: Repository Milestones**
 - **Day 1 Complete**: All 4 programs committed
 - **Day 2 Complete**: All 4 programs committed
-- **Day 3 Complete**: All 16 programs committed
+- **Day 3 Complete**: All 17 programs committed
 - **Day 4 Complete**: All 7 programs committed
-- **Full Repository Complete**: 26/26 programs
+- **Full Repository Complete**: 27/27 programs
 
 ---
 
@@ -155,7 +156,8 @@ Run each program and verify the output matches the sample outputs in the README.
 | HappyNumber.java | Integer (19/7/2) | Stable/Unstable | Number theory |
 | MysteriousExhibitionCounter.java | Integer (9875/999/7) | Final Value, Transformations | Digit sum transformation |
 | PrimeNumberOptimized.java | Integer (12/7/29) | Prime check, divisors | Prime number detection |
-| **AdamNumber.java** | Integer (12/13/21) | Adam number check | **Adam number detection** ✨ |
+| **PrimeRange.java** | Two Integers (start, end) | **Prime numbers in range** | **Find primes in range** ✨ |
+| AdamNumber.java | Integer (12/13/21) | Adam number check | Adam number detection |
 | SpiralMatrix.java | Integer (6) | Spiral matrix | Pattern generation |
 | ReverseNumber.java | Integer (12345) | Original & Reversed | Number reversal |
 
@@ -166,21 +168,21 @@ Run each program and verify the output matches the sample outputs in the README.
 ### **Compile and Run:**
 ```bash
 # Compile
-javac AdamNumber.java
+javac PrimeRange.java
 
 # Run
-java AdamNumber
+java PrimeRange
 
 # Example:
-java AdamNumber
-# Enter: 12
-# Output: Adam number
+java PrimeRange
+# Enter: 10 30
+# Output: 11 13 17 19 23 29 (prime numbers between 10 and 30)
 ```
 
 ### **Input Format:**
 - Most programs read from standard input (console)
-- Enter integer when prompted
-- Some programs read multiple integers on the same line
+- Enter integers when prompted
+- Some programs read multiple integers on the same line (space-separated)
 
 ---
 
@@ -237,7 +239,7 @@ When all programs in a day are committed:
 - Complete Day 2: ✅
 - Complete Day 3: ✅
 - Complete Day 4: ✅
-- **Full Repository Complete**: 26/26 programs 🎉
+- **Full Repository Complete**: 27/27 programs 🎉
 
 ---
 
@@ -260,4 +262,4 @@ When all programs in a day are committed:
 
 **Happy Coding!** 🚀
 
-*This repository is designed for easy tracking of Java programming learning progress. Each program builds on concepts from previous days, creating a comprehensive learning journey from basic control structures to advanced pattern algorithms and number theory concepts including Adam numbers!*
+*This repository is designed for easy tracking of Java programming learning progress. Each program builds on concepts from previous days, creating a comprehensive learning journey from basic control structures to advanced pattern algorithms and number theory concepts including prime number range finding!*
