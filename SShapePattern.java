@@ -8,11 +8,7 @@ public class SShapePattern {
 
         for (int i = 1; i <= n; i++) {
             for (int j = 1; j <= n; j++) {
-                // Conditions for S shape:
-                // - Top row (i == 1), bottom row (i == n), middle row (i == mid)
-                // - Upper part: star on right side (j == n)
-                // - Lower part: star on left side (j == 1)
-                if (i == 1 || i == n || i == mid || (i < mid && j == n) || (i > mid && j == 1)) {
+                if (i == 1 || i == mid || i == n || (i < mid && j == 1) || (i > mid && j == n)) {
                     System.out.print("*");
                 } else {
                     System.out.print(" ");
