@@ -39,10 +39,13 @@ This repository contains a collection of Java programs demonstrating various pro
 
 21. **SpiralPattern.java** - Spiral number pattern using min of distances from edges
 22. **SpiralMatrix.java** - Spiral matrix number pattern with layer-based calculation
+23. **RightTriangle.java** - Right-angled triangle pattern (solid, left-aligned)
+24. **HollowTriangle.java** - Hollow right triangle pattern (borders only)
+25. **SShapePattern.java** - Letter S pattern using nested loops and conditional logic
 
 ## Repository Overview
 
-- **Total Programs**: 24 Java files
+- **Total Programs**: 25 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Concepts Covered**: 
   - Control structures (if-else, switch, loops)
@@ -233,6 +236,7 @@ The program prints divisor pairs as they are found, showing both the small divis
 
 ### Day 4 - Spiral Patterns & Matrix Operations
 - Focus on spiral number patterns and matrix layer-based calculations
+- Sub-topics: Geometric patterns, alphabetic patterns, number patterns
 - Programs: SpiralPattern.java, SpiralMatrix.java
 
 ## Repository URL
