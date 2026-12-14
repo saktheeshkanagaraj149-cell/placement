@@ -33,6 +33,7 @@ This repository contains a collection of Java programs demonstrating various pro
 19. **LockerCombination.java** - Largest/smallest digit extraction and combination
 20. **NumericalIdentityCard.java** - Digit total divisibility check (Accepted/Rejected)
 21. **ReverseNumber.java** - Reverses an integer input by the user
+22. **PrimeNumberOptimized.java** - Prime number check with divisor printing and O(sqrt(n)) time complexity
 
 ### Day 4 - Spiral Patterns & Matrix Operations
 
@@ -41,7 +42,7 @@ This repository contains a collection of Java programs demonstrating various pro
 
 ## Repository Overview
 
-- **Total Programs**: 23 Java files
+- **Total Programs**: 24 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Concepts Covered**: 
   - Control structures (if-else, switch, loops)
@@ -193,6 +194,28 @@ ReverseNumber.java sample output:
 - Input: `1200` → Output: `Original: 1200, Reversed: 21` (trailing zeros are dropped)
 
 The program reads an integer from standard input, reverses its digits using a while loop with modulo and division operations, and prints both the original and reversed values.
+
+**PrimeNumberOptimized.java** - Prime number check with divisor printing and O(sqrt(n)) time complexity.
+
+PrimeNumberOptimized.java sample output:
+- Input: `12` → Output: `Divisors: 1 12 2 3`, `Divisor count: 6`, `12 is a Non-Prime number`
+- Input: `7` → Output: `Divisors: 1 7`, `Divisor count: 2`, `7 is a Prime number`
+- Input: `29` → Output: `Divisors: 1 29`, `Divisor count: 2`, `29 is a Prime number`
+- Input: `100` → Output: `Divisors: 1 100 2 50 4 25 10 10`, `Divisor count: 9`, `100 is a Non-Prime number`
+
+**Time Complexity Improvement:**
+- **Basic Approach** (checking divisors from 1 to num): O(n) time complexity - iterates through all numbers up to `num`
+- **Optimized Approach** (checking divisors from 1 to √num): O(√n) time complexity - only iterates up to the square root of `num`
+
+**How the Optimized Approach Works:**
+- If `i` is a divisor of `num`, then `num/i` is also a divisor
+- When `i = num/i` (perfect square), we count it only once
+- This reduces the number of iterations from `num` to `√num`, which is a significant improvement for large numbers
+- For example, for `num = 100`:
+  - Basic: 100 iterations
+  - Optimized: 10 iterations (√100 = 10)
+
+The program prints divisor pairs as they are found, showing both the small divisor `i` and the corresponding large divisor `num/i`.
 
 ## Program Day Classification
 
