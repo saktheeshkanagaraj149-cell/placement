@@ -4,21 +4,21 @@ This repository contains a collection of Java programs demonstrating various pro
 
 ## Program List
 
-### Day 1 Programs - Basic Control Structures
+### Day 1 - Basic Control Structures
 
 1. **Main.java** - Even/Odd checker using bitwise AND operation
 2. **PlacementChecker.java** - Even/Odd checker with descriptive class name
 3. **NestedIfDivision.java** - Nested if statement for division and quotient check
 4. **IfElseLadder.java** - If-else ladder equivalent to switch statement
 
-### Day 2 Programs - Loop Constructs
+### Day 2 - Loop Constructs
 
 5. **WhileLoopExample.java** - Basic while loop demonstration
 6. **NestedLoopFix.java** - Nested while-do-while loop with break statement
 7. **ContinueLoopExample.java** - While loop with continue statement
 8. **LabeledBreakExample.java** - Labeled break statement for nested loops
 
-### Day 3 Programs - Pattern Printing & Advanced Concepts
+### Day 3 - Advanced Patterns & Number Theory
 
 9. **DiscountCalculator.java** - Tiered discount calculation based on purchase amount
 10. **ShoppingFestivalDiscount.java** - Shopping festival discounts with slabs
@@ -32,6 +32,9 @@ This repository contains a collection of Java programs demonstrating various pro
 18. **MysteriousExhibitionCounter.java** - Digit sum transformation until single digit
 19. **LockerCombination.java** - Largest/smallest digit extraction and combination
 20. **NumericalIdentityCard.java** - Digit total divisibility check (Accepted/Rejected)
+
+### Day 4 - Spiral Patterns & Matrix Operations
+
 21. **SpiralPattern.java** - Spiral number pattern using min of distances from edges
 22. **SpiralMatrix.java** - Spiral matrix number pattern with layer-based calculation
 
@@ -109,7 +112,7 @@ Input is typically provided via standard input (console), and output is displaye
 1 1 1 1 1 1
 1 2 2 2 2 1
 1 2 3 3 2 1
-1 2 3 3 2 2 1
+1 2 3 3 2 1
 1 2 2 2 2 1
 1 1 1 1 1 1
 ```
@@ -148,18 +151,6 @@ Input is typically provided via standard input (console), and output is displaye
 **NumericalIdentityCard.java** (input 1729): Digit Total: 19, Accepted
 **NumericalIdentityCard.java** (input 19): Digit Total: 10, Rejected
 
-## Program Categories
-
-The programs cover various Java programming topics:
-
-1. **Basic Control Structures**: Even/Odd checks, if-else ladders, switch statements
-2. **Loop Constructs**: While loops, do-while loops, nested loops, labeled breaks, continue
-3. **Number Theory**: Happy numbers, digit sums, perfect squares, digital roots
-4. **Practical Applications**: Discount calculations, savings challenges, locker combinations
-5. **Algorithm Problems**: Digit analysis, range searches, verification systems
-6. **Pattern Printing**: Geometric patterns, alphabetic patterns, number patterns
-7. **Spiral Matrix Generation**: Layer-based number placement in matrix format
-
 ## Program Day Classification
 
 ### Day 1 - Basic Control Structures
@@ -172,7 +163,11 @@ The programs cover various Java programming topics:
 
 ### Day 3 - Advanced Patterns & Algorithms
 - Focus on pattern printing, number theory, and complex algorithms
-- Programs: DiscountCalculator.java through SpiralMatrix.java
+- Programs: DiscountCalculator.java through NumericalIdentityCard.java
+
+### Day 4 - Spiral Patterns & Matrix Operations
+- Focus on spiral number patterns and matrix layer-based calculations
+- Programs: SpiralPattern.java, SpiralMatrix.java
 
 ## Repository URL
 
