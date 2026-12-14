@@ -2,10 +2,10 @@
 
 ## 📊 Repository Overview
 
-- **Total Programs**: 25 Java files
+- **Total Programs**: 26 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: Day 4 - Spiral Patterns & Matrix Operations
+- **Last Updated**: Adam Number check with function
 
 ---
 
@@ -52,21 +52,25 @@ _Focus: Pattern printing, number theory, and complex algorithms_
 | 14 | **EndlessEnergyMachine.java** | Alternative happy number program | ☐ |
 | 15 | **PrisonCells.java** | Prisoner's escape challenge (perfect squares) | ☐ |
 | 16 | **MonthlySavingsChallenge.java** | Monthly savings with daily increment calculation | ☐ |
-| 17 | **SecretNumberAuction.java** | Charity auction ticket with highest digit total | ☐ |
-| 18 | **MysteriousExhibitionCounter.java** | Digit sum transformation until single digit | ☐ |
-| 19 | **LockerCombination.java** | Largest/smallest digit extraction and combination | ☐ |
-| 20 | **NumericalIdentityCard.java** | Digit total divisibility check (Accepted/Rejected) | ☐ |
-| 21 | **ReverseNumber.java** | Reverses an integer input by the user | ☐ |
-| 22 | **PrimeNumberOptimized.java** | Prime number check with divisor printing and O(sqrt(n)) time complexity | ☐ |
-| 23 | **SpiralPattern.java** | Spiral number pattern using min of distances from edges | ☐ |
-| 23 | **SpiralMatrix.java** | Spiral matrix number pattern with layer-based calculation | ☐ |
+| 16 | **SecretNumberAuction.java** | Charity auction ticket with highest digit total | ☐ |
+| 17 | **MysteriousExhibitionCounter.java** | Digit sum transformation until single digit | ☐ |
+| 18 | **LockerCombination.java** | Largest/smallest digit extraction and combination | ☐ |
+| 19 | **NumericalIdentityCard.java** | Digit total divisibility check (Accepted/Rejected) | ☐ |
+| 20 | **ReverseNumber.java** | Reverses an integer input by the user | ☐ |
+| 21 | **PrimeNumberOptimized.java** | Prime number check with divisor printing and O(sqrt(n)) time complexity | ☐ |
+| 21.1 | **AdamNumber.java** | Adam number check using static function with return type and argument | ☐ |
+| 22 | **SpiralPattern.java** | Spiral number pattern using min of distances from edges | ☐ |
+| 23 | **SpiralMatrix.java** - Spiral matrix number pattern with layer-based calculation | ☐ |
+| 24 | **RightTriangle.java** - Right-angled triangle pattern (solid, left-aligned) | ☐ |
+| 25 | **HollowTriangle.java** - Hollow right triangle pattern (borders only) | ☐ |
+| 26 | **SShapePattern.java** - Letter S pattern using nested loops and conditional logic | ☐ |
 
 **Day 3 Complete**: ☐
 
 ---
 
 ### **Day 4 - Spiral Patterns & Matrix Operations** (7 programs)
-_Focus: Spiral number patterns, matrix layer-based calculations, geometric & alphabetic patterns, prime number checking_
+_Focus: Spiral number patterns and matrix layer-based calculations, geometric & alphabetic patterns, prime number checking_
 
 | # | Program | Key Concept | Track Progress |
 |---|---------|-------------|----------------|
@@ -86,13 +90,13 @@ _Focus: Spiral number patterns, matrix layer-based calculations, geometric & alp
 |-----|----------|-----------|------------|
 | **Day 1** | 4 programs | ☐ / 4 | ___% |
 | **Day 2** | 4 programs | ☐ / 4 | ___% |
-| **Day 3** | 15 programs | ☐ / 15 | ___% |
+| **Day 3** | 16 programs | ☐ / 16 | ___% |
 | **Day 4** | 7 programs | ☐ / 7 | ___% |
-| **TOTAL** | **25 programs** | ☐ / **25** | ___% |
+| **TOTAL** | **26 programs** | ☐ / **26** | ___% |
 
 ---
 
-## 🎯 Program Categories
+## 📋 Program Categories
 
 ### **Control Structures**
 - Main.java, PlacementChecker.java, NestedIfDivision.java, IfElseLadder.java
@@ -105,7 +109,7 @@ _Focus: Spiral number patterns, matrix layer-based calculations, geometric & alp
 - MonthlySavingsChallenge.java, SecretNumberAuction.java
 - MysteriousExhibitionCounter.java, LockerCombination.java
 - NumericalIdentityCard.java, ReverseNumber.java
-- PrimeNumberOptimized.java
+- **PrimeNumberOptimized.java**, **AdamNumber.java** ← **Newly Added**
 
 ### **Pattern Printing**
 - LeftTriangle.java, RightTriangle.java, HollowTriangle.java
@@ -135,9 +139,9 @@ Run each program and verify the output matches the sample outputs in the README.
 ### **Method 4: Repository Milestones**
 - **Day 1 Complete**: All 4 programs committed
 - **Day 2 Complete**: All 4 programs committed
-- **Day 3 Complete**: All 15 programs committed
+- **Day 3 Complete**: All 16 programs committed
 - **Day 4 Complete**: All 7 programs committed
-- **Full Repository Complete**: 25/25 programs
+- **Full Repository Complete**: 26/26 programs
 
 ---
 
@@ -151,26 +155,26 @@ Run each program and verify the output matches the sample outputs in the README.
 | HappyNumber.java | Integer (19/7/2) | Stable/Unstable | Number theory |
 | MysteriousExhibitionCounter.java | Integer (9875/999/7) | Final Value, Transformations | Digit sum transformation |
 | PrimeNumberOptimized.java | Integer (12/7/29) | Prime check, divisors | Prime number detection |
+| **AdamNumber.java** | Integer (12/13/21) | Adam number check | **Adam number detection** ✨ |
 | SpiralMatrix.java | Integer (6) | Spiral matrix | Pattern generation |
-| LockerCombination.java | Integer (58392/7777/4058) | Largest, Smallest, Combination | Digit analysis |
+| ReverseNumber.java | Integer (12345) | Original & Reversed | Number reversal |
 
 ---
 
-## 🛠️ Running Programs
+## 🔧 Running Programs
 
 ### **Compile and Run:**
 ```bash
 # Compile
-javac ProgramName.java
+javac AdamNumber.java
 
 # Run
-java ProgramName
+java AdamNumber
 
 # Example:
-javac PrimeNumberOptimized.java
-java PrimeNumberOptimized
-# Enter: 7
-# Output: Divisors: 1 7, Divisor count: 2, 7 is a Prime number
+java AdamNumber
+# Enter: 12
+# Output: Adam number
 ```
 
 ### **Input Format:**
@@ -219,7 +223,7 @@ When all programs in a day are committed:
 ### **Best Practices:**
 1. **Commit after each program**: Don't wait to commit all at once
 2. **Descriptive commit messages**: Include program name and day
-3. **Test before committing**: Run program with sample inputs
+3. **Test before committing**: Run program with known inputs
 4. **Update README first**: Document before committing code
 5. **Push to GitHub**: Keep backup and access from anywhere
 
@@ -233,7 +237,7 @@ When all programs in a day are committed:
 - Complete Day 2: ✅
 - Complete Day 3: ✅
 - Complete Day 4: ✅
-- **Full Repository Complete**: 25/25 programs 🎉
+- **Full Repository Complete**: 26/26 programs 🎉
 
 ---
 
@@ -256,4 +260,4 @@ When all programs in a day are committed:
 
 **Happy Coding!** 🚀
 
-*This repository is designed for easy tracking of Java programming learning progress. Each program builds on concepts from previous days, creating a comprehensive learning journey from basic control structures to advanced pattern algorithms.*
+*This repository is designed for easy tracking of Java programming learning progress. Each program builds on concepts from previous days, creating a comprehensive learning journey from basic control structures to advanced pattern algorithms and number theory concepts including Adam numbers!*
