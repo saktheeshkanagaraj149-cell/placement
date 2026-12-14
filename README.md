@@ -32,6 +32,7 @@ This repository contains a collection of Java programs demonstrating various pro
 18. **MysteriousExhibitionCounter.java** - Digit sum transformation until single digit
 19. **LockerCombination.java** - Largest/smallest digit extraction and combination
 20. **NumericalIdentityCard.java** - Digit total divisibility check (Accepted/Rejected)
+21. **ReverseNumber.java** - Reverses an integer input by the user
 
 ### Day 4 - Spiral Patterns & Matrix Operations
 
@@ -40,7 +41,7 @@ This repository contains a collection of Java programs demonstrating various pro
 
 ## Repository Overview
 
-- **Total Programs**: 22 Java files
+- **Total Programs**: 23 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Concepts Covered**: 
   - Control structures (if-else, switch, loops)
@@ -182,6 +183,16 @@ Numbers 1 through (n×n) are placed in a spiral pattern, starting from the top-l
 **NumericalIdentityCard.java** (input 18): Digit Total: 9, Accepted
 **NumericalIdentityCard.java** (input 1729): Digit Total: 19, Accepted
 **NumericalIdentityCard.java** (input 19): Digit Total: 10, Rejected
+
+**ReverseNumber.java** (user input): Reverses an integer provided by the user.
+
+ReverseNumber.java sample output:
+- Input: `12345` → Output: `Original: 12345, Reversed: 54321`
+- Input: `123` → Output: `Original: 123, Reversed: 321`
+- Input: `-123` → Output: `Original: -123, Reversed: -321` (note: this simple implementation may not handle negative numbers correctly in all cases)
+- Input: `1200` → Output: `Original: 1200, Reversed: 21` (trailing zeros are dropped)
+
+The program reads an integer from standard input, reverses its digits using a while loop with modulo and division operations, and prints both the original and reversed values.
 
 ## Program Day Classification
 
