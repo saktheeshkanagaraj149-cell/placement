@@ -24,10 +24,11 @@ This repository contains a collection of Java programs demonstrating various pro
 18. **MysteriousExhibitionCounter.java** - Digit sum transformation until single digit
 19. **LockerCombination.java** - Largest/smallest digit extraction and combination
 20. **NumericalIdentityCard.java** - Digit total divisibility check (Accepted/Rejected)
+21. **SpiralPattern.java** - Spiral number pattern using min of distances from edges
 
 ## Repository Overview
 
-- **Total Programs**: 20 Java files
+- **Total Programs**: 21 Java files
 - **Difficulty Levels**: Easy to Intermediate
 - **Concepts Covered**: 
   - Control structures (if-else, switch, loops)
@@ -36,7 +37,7 @@ This repository contains a collection of Java programs demonstrating various pro
   - Happy number detection
   - Digital root calculation
   - Digit extraction (modulo and division)
-  - Pattern printing
+  - Pattern printing (including number patterns)
   - Divisibility checks
   - Combination calculations
 
@@ -60,6 +61,7 @@ The programs cover various Java programming topics:
 3. **Number Theory**: Happy numbers, digit sums, perfect squares, digital roots
 4. **Practical Applications**: Discount calculations, savings challenges, locker combinations
 5. **Algorithm Problems**: Digit analysis, range searches, verification systems
+6. **Pattern Printing**: Geometric patterns, alphabetic patterns, number patterns
 
 ---
 
