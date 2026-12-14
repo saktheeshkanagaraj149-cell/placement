@@ -97,15 +97,23 @@ Input is typically provided via standard input (console), and output is displaye
 ```
 
 **SShapePattern.java** (n=7):
+The program prints an S-shaped pattern using nested loops and conditional logic. Due to monospace font rendering, the S shape appearance varies. The pattern features:
+- Top and bottom horizontal bars (rows 1 and n)
+- Middle horizontal bar (row `mid = (n+1)/2`)
+- Upper section: a star (`*`) positioned on the left edge in rows above the middle
+- Lower section: a star (`*`) positioned on the right edge in rows below the middle
+
+Output for n=7 (7 characters per row):
 ```
+*******   
+*     
+*     
 *******
-*     *
-*     *
-*******
-    *
-    *
-    *
+      *
+      *
+      *
 ```
+Each row contains exactly 7 characters. The S-shape becomes recognizable when viewed in a monospace font, with the left-positioned stars in upper rows and right-positioned stars in lower rows forming the characteristic S curvature alongside the horizontal bars.
 
 **SpiralPattern.java** (row=6):
 ```
