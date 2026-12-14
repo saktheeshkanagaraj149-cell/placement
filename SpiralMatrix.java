@@ -1,6 +1,9 @@
+import java.util.Scanner;
+
 public class SpiralMatrix {
     public static void main(String[] args) {
-        int row = 6;
+        Scanner sc = new Scanner(System.in);
+        int row = sc.nextInt();
 
         for (int i = 0; i < row; i++) {
             for (int j = 0; j < row; j++) {
@@ -23,5 +26,6 @@ public class SpiralMatrix {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
