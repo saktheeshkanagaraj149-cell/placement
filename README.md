@@ -142,10 +142,13 @@ Each row has exactly `n + 2` columns of output characters including spacing, cre
 1 1 1 1 1 1
 ```
 
-**SpiralMatrix.java** (row=6):
-The SpiralMatrix program generates a 6x6 matrix with numbers arranged in a spiral pattern starting from the outer layer inward, with consecutive numbers placed in a clockwise direction.
+**SpiralMatrix.java** (user input):
+The SpiralMatrix program generates a spiral matrix with user-specified dimensions. The user provides the row size (n), and the program creates an n×n matrix with numbers arranged in a spiral pattern starting from the outer layer inward, with consecutive numbers placed in a clockwise direction.
 
-SpiralMatrix.java (row=6) output:
+**How to run:**
+Input a positive integer for the matrix size (e.g., `6` for a 6×6 matrix).
+
+**SpiralMatrix.java sample output for input `6`:**
 ```
 1  2  3  4  5  6 
 20 21 22 23 24  7 
@@ -154,7 +157,7 @@ SpiralMatrix.java (row=6) output:
 17 30 29 28 27 10 
 16 15 14 13 12 11 
 ```
-Numbers 1 through 36 are placed in a spiral pattern, starting from the top-left corner (1) and moving clockwise inward, with each "layer" of the spiral containing consecutive numbers.
+Numbers 1 through (n×n) are placed in a spiral pattern, starting from the top-left corner (1) and moving clockwise inward, with each "layer" of the spiral containing consecutive numbers. The program reads the matrix size from standard input.
 
 ### Algorithm Programs Sample Outputs:
 
