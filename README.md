@@ -4,10 +4,10 @@ This repository contains Java programs organized by the date they were added, he
 
 ## 📊 Repository Overview
 
-- **Total Programs**: 29 Java files
-- **Date Range**: Oldest: 9b3d61c to Latest: 6726027
+- **Total Programs**: 30 Java files
+- **Date Range**: Oldest: 9b3d61c to Latest: c87eb75
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Structure**: 5 Days of learning progression
+- **Structure**: 4 Days of learning progression (with Day 5 additions)
 
 ---
 
@@ -39,7 +39,7 @@ _Focus: Different types of loops and loop control statements_
 
 ---
 
-## 📅 Day 3 - Advanced Patterns & Number Theory (19 programs)
+## 📅 Day 3 - Advanced Patterns & Number Theory (20 programs)
 _Focus: Pattern printing, number theory, and complex algorithms_
 
 | # | Program | Git Commit | Key Concept | Status |
@@ -67,10 +67,13 @@ _Focus: Pattern printing, number theory, and complex algorithms_
 | 26 | **SShapePattern.java** | 0133809 | Letter S pattern using nested loops and conditional logic | ☐ |
 | 27 | **PrimeRangeV2.java** | 2d40bce | Prime number finder with static print method and no-argument call | ☐ |
 | 28 | **MenuDrivenNumberCheck.java** | a686814 | Menu-driven program combining Adam, Happy, and Reverse number checks | ☐ |
+| 29 | **DigitSumProduct.java** | 7bda6b5 | Digit sum vs digit product comparison program | ☐ |
+| 30 | **DigitprodComparison.java** | 6c2e470 | Digit sum vs digit product comparison with single-pass algorithm | ☐ |
+| 30+1 | **DigitSumProductRecursive.java** | c87eb75 | Recursive digit sum vs product comparison program | ☐ |
 
 **Day 3 Complete**: ☐
 
-**Day 3 Programs Count**: 19 programs
+**Day 3 Programs Count**: 21 programs
 
 ---
 
@@ -89,16 +92,14 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 
 ---
 
-## 📅 Day 5 - Number Theory Methods & Utilities (5 programs)
-_Focus: Static methods for number checking, reversal, primality testing, and happiness assessment_
+## 📅 Day 5 - Recursive Number Methods (1 program)
+_Focus: Recursive methods for digit operations and factorial calculation_
 
 | # | Program | Git Commit | Key Concept | Status |
 |---|---------|------------|------------|--------|
-| 28 | **NumberChecker.java** | 6726027 | Menu-driven number checker with 4 static methods for Adam, Reverse, Prime, and Happy number checks | ☐ |
+| 30+1 | **DigitSumProductRecursive.java** | c87eb75 | Recursive digit sum vs product comparison program | ☐ |
 
 **Day 5 Complete**: ☐
-
-**Day 5 Programs Count**: 1 program
 
 ---
 
@@ -108,10 +109,10 @@ _Focus: Static methods for number checking, reversal, primality testing, and hap
 |-----|----------|-----------|------------|
 | **Day 1** | 4 programs | ☐ / 4 | ___% |
 | **Day 2** | 4 programs | ☐ / 4 | ___% |
-| **Day 3** | 19 programs | ☐ / 19 | ___% |
+| **Day 3** | 21 programs | ☐ / 21 | ___% |
 | **Day 4** | 7 programs | ☐ / 7 | ___% |
 | **Day 5** | 1 program | ☐ / 1 | ___% |
-| **TOTAL** | **29 programs** | ☐ / **29** | ___% |
+| **TOTAL** | **31 programs** | ☐ / **31** | ___% |
 
 ---
 
@@ -127,7 +128,7 @@ _Focus: Static methods for number checking, reversal, primality testing, and hap
 - MysteriousExhibitionCounter.java, LockerCombination.java
 - NumericalIdentityCard.java, ReverseNumber.java
 - **PrimeNumberOptimized.java**, **AdamNumber.java**, **PrimeRange.java**, **PrimeRangeV2.java**
-- **MenuDrivenNumberCheck.java**
+- **MenuDrivenNumberCheck.java**, **DigitSumProduct.java**, **DigitprodComparison.java**, **DigitSumProductRecursive.java**
 
 ### **Pattern Printing** (Day 3-4)
 - LeftTriangle.java (implied), RightTriangle.java, HollowTriangle.java
@@ -147,7 +148,7 @@ Use the checkboxes (☐) in the tables above to mark each program as completed a
 ### **Method 2: Git Commit History**
 Check the order your programs were added:
 ```bash
-git log --oneline --reverse
+git log --oneline
 ```
 This shows programs in the exact order they were added to the repository (see list above).
 
@@ -158,10 +159,10 @@ Run each program and verify the output matches the sample outputs in the README.
 Mark a day complete when all programs for that day are committed:
 - **Day 1 Complete**: All 4 programs committed
 - **Day 2 Complete**: All 4 programs committed
-- **Day 3 Complete**: All 19 programs committed
+- **Day 3 Complete**: All 21 programs committed
 - **Day 4 Complete**: All 7 programs committed
 - **Day 5 Complete**: All 1 programs committed
-- **Full Repository Complete**: 29/29 programs ✅
+- **Full Repository Complete**: 31/31 programs ✅
 
 ---
 
@@ -175,51 +176,37 @@ Mark a day complete when all programs for that day are committed:
 | HappyNumber.java | Integer (19/7/2) | Stable/Unstable | Number theory |
 | MysteriousExhibitionCounter.java | Integer (9875/999/7) | Final Value, Transformations | Digit sum transformation |
 | PrimeNumberOptimized.java | Integer (12/7/29) | Prime check, divisors | Prime number detection |
-| **MenuDrivenNumberCheck.java** | Choice (1-5) + Number | **Adam/Happy/Reverse/Prime** | **Menu-driven number checks** ✨ |
+| **DigitSumProductRecursive.java** | Integer | **Accepted/Rejected** | **Recursive digit comparison** ✨ |
 | SpiralMatrix.java | Integer (6) | Spiral matrix | Pattern generation |
 | ReverseNumber.java | Integer (12345) | Original & Reversed | Number reversal |
 
 ---
 
-## 🔧 Running Programs
+## 🏃‍♂️ How to Run Programs
 
 ### **Compile and Run:**
 ```bash
 # Compile
-javac NumberChecker.java
+javac DigitSumProductRecursive.java
 
 # Run
-java NumberChecker
+java DigitSumProductRecursive
 
 # Example:
-java NumberChecker
-# Enter choice: 1
-# Enter a number: 12
-# Output: 12 is an Adam Number.
+java DigitSumProductRecursive
+# Input: 22
+# Output: Accepted
 
 # Or:
-# Enter choice: 2
-# Enter a number: 123
-# Output: Reversed Number: 321
-
-# Or:
-# Enter choice: 3
-# (Program prompts: Enter a number: )
-# (Output depends on whether number is prime)
-
-# Or:
-# Enter choice: 4
-# Enter a number: 7
-# (Program prompts: Enter a number: )
-# Output: It is a Happy Number.   (if 7 is happy)
-# Or: It is NOT a Happy Number.  (if 7 is not happy)
+java Main
+# Input: 5
+# Output: 5 4 3 2 1 (factorial steps)
 ```
 
 ### **Input Format:**
 - Most programs read from standard input (console)
 - Enter integers when prompted (space-separated for multiple inputs)
 - Some programs have default values built-in
-- Day 5 programs often prompt for input within the program
 
 ---
 
@@ -228,7 +215,7 @@ java NumberChecker
 ```
 D:\Project\AI bot local agent\
 ├── README.md          # This chronological tracking guide
-├── *.java             # All 29 Java program files
+├── *.java             # All 31 Java program files
 ├── (git history shows exact addition order)
 └── .git/              # Git repository for version control
 ```
@@ -277,7 +264,7 @@ When all programs in a day are committed:
 - Complete Day 3: ✅
 - Complete Day 4: ✅
 - Complete Day 5: ✅
-- **Full Repository Complete**: 29/29 programs 🎉
+- **Full Repository Complete**: 31/31 programs 🎉
 
 ---
 
@@ -304,11 +291,11 @@ When all programs in a day are committed:
 ```
 Day 1: [☐] [☐] [☐] [☐] 0/4 (0%)
 Day 2: [☐] [☐] [☐] [☐] 0/4 (0%)
-Day 3: [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/19 (0%)
+Day 3: [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/21 (0%)
 Day 4: [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/7 (0%)
 Day 5: [☐] 0/1 (0%)
 
-TOTAL: 0/29 (0%)
+TOTAL: 0/31 (0%)
 ```
 
 ### **Target Milestones:**
@@ -316,18 +303,18 @@ TOTAL: 0/29 (0%)
 - ✅ Complete Day 2: Master loop constructs
 - ✅ Complete Day 3: Advanced number theory and patterns
 - ✅ Complete Day 4: Geometric and spiral patterns
-- ✅ Complete Day 5: Number theory methods and utilities
-- 🏆 **Full Repository Complete**: 29/29 programs 🎉
+- ✅ Complete Day 5: Recursive digit and factorial methods
+- 🏆 **Full Repository Complete**: 31/31 programs 🎉
 
 ---
 
 **Happy Learning!** 🚀
 
-*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced pattern algorithms and number theory concepts. Each program builds on the previous ones, creating a comprehensive learning journey!*
+*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced recursive algorithms and number theory. Each program builds on the previous ones, creating a comprehensive learning journey!*
 
 ---
 
-*Last Updated: 6726027 - NumberChecker.java added*
+*Last Updated: c87eb75 - DigitSumProductRecursive.java added*
 
 ---
 
