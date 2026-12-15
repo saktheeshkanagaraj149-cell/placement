@@ -4,10 +4,10 @@ This repository contains Java programs organized by the date they were added, he
 
 ## 📊 Repository Overview
 
-- **Total Programs**: 28 Java files
-- **Date Range**: Oldest: 9b3d61c to Latest: a686814
+- **Total Programs**: 29 Java files
+- **Date Range**: Oldest: 9b3d61c to Latest: 6726027
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Structure**: 4 Days of learning progression
+- **Structure**: 5 Days of learning progression
 
 ---
 
@@ -89,6 +89,19 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 
 ---
 
+## 📅 Day 5 - Number Theory Methods & Utilities (5 programs)
+_Focus: Static methods for number checking, reversal, primality testing, and happiness assessment_
+
+| # | Program | Git Commit | Key Concept | Status |
+|---|---------|------------|------------|--------|
+| 28 | **NumberChecker.java** | 6726027 | Menu-driven number checker with 4 static methods for Adam, Reverse, Prime, and Happy number checks | ☐ |
+
+**Day 5 Complete**: ☐
+
+**Day 5 Programs Count**: 1 program
+
+---
+
 ## 📈 Progress Tracking Summary
 
 | Day | Programs | Completed | Percentage |
@@ -97,7 +110,8 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 | **Day 2** | 4 programs | ☐ / 4 | ___% |
 | **Day 3** | 19 programs | ☐ / 19 | ___% |
 | **Day 4** | 7 programs | ☐ / 7 | ___% |
-| **TOTAL** | **28 programs** | ☐ / **28** | ___% |
+| **Day 5** | 1 program | ☐ / 1 | ___% |
+| **TOTAL** | **29 programs** | ☐ / **29** | ___% |
 
 ---
 
@@ -107,12 +121,13 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 - Main.java, PlacementChecker.java, NestedIfDivision.java, IfElseLadder.java
 - WhileLoopExample.java, NestedLoopFix.java, ContinueLoopExample.java, LabeledBreakExample.java
 
-### **Number Theory & Algorithms** (Day 3)
+### **Number Theory & Algorithms** (Day 3-5)
 - HappyNumber.java, EndlessEnergyMachine.java, PrisonCells.java
 - MonthlySavingsChallenge.java, SecretNumberAuction.java
 - MysteriousExhibitionCounter.java, LockerCombination.java
 - NumericalIdentityCard.java, ReverseNumber.java
-- **PrimeNumberOptimized.java**, **AdamNumber.java**, **PrimeRange.java**, **PrimeRangeV2.java**, **MenuDrivenNumberCheck.java**
+- **PrimeNumberOptimized.java**, **AdamNumber.java**, **PrimeRange.java**, **PrimeRangeV2.java**
+- **MenuDrivenNumberCheck.java**
 
 ### **Pattern Printing** (Day 3-4)
 - LeftTriangle.java (implied), RightTriangle.java, HollowTriangle.java
@@ -145,7 +160,8 @@ Mark a day complete when all programs for that day are committed:
 - **Day 2 Complete**: All 4 programs committed
 - **Day 3 Complete**: All 19 programs committed
 - **Day 4 Complete**: All 7 programs committed
-- **Full Repository Complete**: 28/28 programs ✅
+- **Day 5 Complete**: All 1 programs committed
+- **Full Repository Complete**: 29/29 programs ✅
 
 ---
 
@@ -159,7 +175,7 @@ Mark a day complete when all programs for that day are committed:
 | HappyNumber.java | Integer (19/7/2) | Stable/Unstable | Number theory |
 | MysteriousExhibitionCounter.java | Integer (9875/999/7) | Final Value, Transformations | Digit sum transformation |
 | PrimeNumberOptimized.java | Integer (12/7/29) | Prime check, divisors | Prime number detection |
-| **MenuDrivenNumberCheck.java** | Choice (1-3) + Number | **Adam/Happy/Reverse** | **Choice-driven number checks** ✨ |
+| **MenuDrivenNumberCheck.java** | Choice (1-5) + Number | **Adam/Happy/Reverse/Prime** | **Menu-driven number checks** ✨ |
 | SpiralMatrix.java | Integer (6) | Spiral matrix | Pattern generation |
 | ReverseNumber.java | Integer (12345) | Original & Reversed | Number reversal |
 
@@ -170,32 +186,40 @@ Mark a day complete when all programs for that day are committed:
 ### **Compile and Run:**
 ```bash
 # Compile
-javac MenuDrivenNumberCheck.java
+javac NumberChecker.java
 
 # Run
-java MenuDrivenNumberCheck
+java NumberChecker
 
 # Example:
-java MenuDrivenNumberCheck
+java NumberChecker
 # Enter choice: 1
-# Enter number: 12
-# Output: 12 is an Adam Number
+# Enter a number: 12
+# Output: 12 is an Adam Number.
 
 # Or:
 # Enter choice: 2
-# Enter number: 7
-# Output: 7 is a Happy Number
+# Enter a number: 123
+# Output: Reversed Number: 321
 
 # Or:
 # Enter choice: 3
-# Enter number: 123
-# Output: Reversed Number: 321
+# (Program prompts: Enter a number: )
+# (Output depends on whether number is prime)
+
+# Or:
+# Enter choice: 4
+# Enter a number: 7
+# (Program prompts: Enter a number: )
+# Output: It is a Happy Number.   (if 7 is happy)
+# Or: It is NOT a Happy Number.  (if 7 is not happy)
 ```
 
 ### **Input Format:**
 - Most programs read from standard input (console)
 - Enter integers when prompted (space-separated for multiple inputs)
 - Some programs have default values built-in
+- Day 5 programs often prompt for input within the program
 
 ---
 
@@ -204,7 +228,7 @@ java MenuDrivenNumberCheck
 ```
 D:\Project\AI bot local agent\
 ├── README.md          # This chronological tracking guide
-├── *.java             # All 28 Java program files
+├── *.java             # All 29 Java program files
 ├── (git history shows exact addition order)
 └── .git/              # Git repository for version control
 ```
@@ -252,7 +276,8 @@ When all programs in a day are committed:
 - Complete Day 2: ✅
 - Complete Day 3: ✅
 - Complete Day 4: ✅
-- **Full Repository Complete**: 28/28 programs 🎉
+- Complete Day 5: ✅
+- **Full Repository Complete**: 29/29 programs 🎉
 
 ---
 
@@ -279,28 +304,30 @@ When all programs in a day are committed:
 ```
 Day 1: [☐] [☐] [☐] [☐] 0/4 (0%)
 Day 2: [☐] [☐] [☐] [☐] 0/4 (0%)
-Day 3: [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/19 (0%)
+Day 3: [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/19 (0%)
 Day 4: [☐] [☐] [☐] [☐] [☐] [☐] [☐] 0/7 (0%)
+Day 5: [☐] 0/1 (0%)
 
-TOTAL: 0/28 (0%)
+TOTAL: 0/29 (0%)
 ```
 
 ### **Target Milestones:**
 - ✅ Complete Day 1: Unlock fundamental Java concepts
 - ✅ Complete Day 2: Master loop constructs
-- ✅ Complete Day 3: Advanced number theory and patterns (including prime finding, Adam numbers)
+- ✅ Complete Day 3: Advanced number theory and patterns
 - ✅ Complete Day 4: Geometric and spiral patterns
-- 🏆 **Full Repository**: 28/28 programs 🎉
+- ✅ Complete Day 5: Number theory methods and utilities
+- 🏆 **Full Repository Complete**: 29/29 programs 🎉
 
 ---
 
 **Happy Learning!** 🚀
 
-*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced pattern algorithms and number theory concepts including prime number finding, Adam numbers, and menu-driven checks. Each program builds on the previous ones, creating a comprehensive learning journey!*
+*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced pattern algorithms and number theory concepts. Each program builds on the previous ones, creating a comprehensive learning journey!*
 
 ---
 
-*Last Updated: a686814 - MenuDrivenNumberCheck.java added*
+*Last Updated: 6726027 - NumberChecker.java added*
 
 ---
 
