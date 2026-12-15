@@ -5,7 +5,7 @@ This repository contains Java programs organized by the date they were added, he
 ## 📊 Repository Overview
 
 - **Total Programs**: 28 Java files
-- **Date Range**: Oldest: 9b3d61c to Latest: 2d40bce
+- **Date Range**: Oldest: 9b3d61c to Latest: a686814
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
 - **Structure**: 4 Days of learning progression
 
@@ -39,7 +39,7 @@ _Focus: Different types of loops and loop control statements_
 
 ---
 
-## 📅 Day 3 - Advanced Patterns & Number Theory (17 programs)
+## 📅 Day 3 - Advanced Patterns & Number Theory (19 programs)
 _Focus: Pattern printing, number theory, and complex algorithms_
 
 | # | Program | Git Commit | Key Concept | Status |
@@ -66,10 +66,11 @@ _Focus: Pattern printing, number theory, and complex algorithms_
 | 25 | **HollowTriangle.java** | c6dc48b | Hollow right triangle pattern (borders only) | ☐ |
 | 26 | **SShapePattern.java** | 0133809 | Letter S pattern using nested loops and conditional logic | ☐ |
 | 27 | **PrimeRangeV2.java** | 2d40bce | Prime number finder with static print method and no-argument call | ☐ |
+| 28 | **MenuDrivenNumberCheck.java** | a686814 | Menu-driven program combining Adam, Happy, and Reverse number checks | ☐ |
 
 **Day 3 Complete**: ☐
 
-**Day 3 Programs Count**: 19 programs (original 17 + PrimeRangeV2)
+**Day 3 Programs Count**: 19 programs
 
 ---
 
@@ -111,7 +112,7 @@ _Focus: Spiral number patterns and matrix layer-based calculations, geometric & 
 - MonthlySavingsChallenge.java, SecretNumberAuction.java
 - MysteriousExhibitionCounter.java, LockerCombination.java
 - NumericalIdentityCard.java, ReverseNumber.java
-- **PrimeNumberOptimized.java**, **AdamNumber.java**, **PrimeRange.java**, **PrimeRangeV2.java**
+- **PrimeNumberOptimized.java**, **AdamNumber.java**, **PrimeRange.java**, **PrimeRangeV2.java**, **MenuDrivenNumberCheck.java**
 
 ### **Pattern Printing** (Day 3-4)
 - LeftTriangle.java (implied), RightTriangle.java, HollowTriangle.java
@@ -158,9 +159,7 @@ Mark a day complete when all programs for that day are committed:
 | HappyNumber.java | Integer (19/7/2) | Stable/Unstable | Number theory |
 | MysteriousExhibitionCounter.java | Integer (9875/999/7) | Final Value, Transformations | Digit sum transformation |
 | PrimeNumberOptimized.java | Integer (12/7/29) | Prime check, divisors | Prime number detection |
-| **PrimeRange.java** | Two Integers (start, end) | **Prime numbers in range** | **Find primes in range** ✨ |
-| **PrimeRangeV2.java** | Two Integers (start, end) | **Prime numbers in range** | **Find primes in range (v2)** ✨ |
-| AdamNumber.java | Integer (12/13/21) | Adam number check | Adam number detection |
+| **MenuDrivenNumberCheck.java** | Choice (1-3) + Number | **Adam/Happy/Reverse** | **Choice-driven number checks** ✨ |
 | SpiralMatrix.java | Integer (6) | Spiral matrix | Pattern generation |
 | ReverseNumber.java | Integer (12345) | Original & Reversed | Number reversal |
 
@@ -171,21 +170,26 @@ Mark a day complete when all programs for that day are committed:
 ### **Compile and Run:**
 ```bash
 # Compile
-javac PrimeRangeV2.java
+javac MenuDrivenNumberCheck.java
 
 # Run
-java PrimeRangeV2
+java MenuDrivenNumberCheck
 
 # Example:
-java PrimeRangeV2
-# Input: 10 30
-# Output: 11 13 17 19 23 29
+java MenuDrivenNumberCheck
+# Enter choice: 1
+# Enter number: 12
+# Output: 12 is an Adam Number
 
-# Or run Main.java
-javac Main.java
-java Main
-# Input: 8
-# Output: Even
+# Or:
+# Enter choice: 2
+# Enter number: 7
+# Output: 7 is a Happy Number
+
+# Or:
+# Enter choice: 3
+# Enter number: 123
+# Output: Reversed Number: 321
 ```
 
 ### **Input Format:**
@@ -284,7 +288,7 @@ TOTAL: 0/28 (0%)
 ### **Target Milestones:**
 - ✅ Complete Day 1: Unlock fundamental Java concepts
 - ✅ Complete Day 2: Master loop constructs
-- ✅ Complete Day 3: Advanced number theory and patterns (including prime finding)
+- ✅ Complete Day 3: Advanced number theory and patterns (including prime finding, Adam numbers)
 - ✅ Complete Day 4: Geometric and spiral patterns
 - 🏆 **Full Repository**: 28/28 programs 🎉
 
@@ -292,11 +296,11 @@ TOTAL: 0/28 (0%)
 
 **Happy Learning!** 🚀
 
-*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced pattern algorithms and number theory concepts including prime number finding. Each program builds on the previous ones, creating a comprehensive learning journey!*
+*This repository is meticulously organized by date added, making it easy to track your Java programming progression from fundamental concepts to advanced pattern algorithms and number theory concepts including prime number finding, Adam numbers, and menu-driven checks. Each program builds on the previous ones, creating a comprehensive learning journey!*
 
 ---
 
-*Last Updated: 2d40bce - PrimeRangeV2.java added*
+*Last Updated: a686814 - MenuDrivenNumberCheck.java added*
 
 ---
 
