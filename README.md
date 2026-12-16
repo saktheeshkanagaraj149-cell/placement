@@ -1,120 +1,82 @@
 # Java Placement Programs Repository
 
-This repository contains Java programs organized by the date they were added.
+This repository contains Java programs organized by learning progression, covering fundamental programming concepts to advanced algorithms.
 
-## Program List
+## Repository Overview
+
+- **Total Programs**: 33 Java files
+- **Repository**: `https://github.com/saktheeshkanaj149-cell/placement.git`
+- **Last Updated**: FibonacciMemoization.java added
+
+---
+
+## Learning Journey
+
+- **First Commit**: 9b3d61c - Initial commit with Even/Odd checker
+- **Last Commit**: 86448d1 - FibonacciMemoization.java added
+- **Total Commits**: 43
+- **Active Days**: Spanning from initial setup to recursive methods
+- **Longest Streak**: Programs added across multiple sessions focusing on different Java concepts
+
+---
+
+## Learning Path
 
 ### Day 1 - Basic Control Structures (4 programs)
-1. Main.java - Even/Odd checker
-2. PlacementChecker.java - Even/Odd checker with descriptive class name
-3. NestedIfDivision.java - Nested if for division and quotient check
-4. IfElseLadder.java - If-else ladder equivalent to switch statement
+- Main.java - Even/Odd checker
+- PlacementChecker.java - Even/Odd with descriptive class name
+- NestedIfDivision.java - Nested if for division and quotient check
+- IfElseLadder.java - If-else ladder equivalent to switch statement
 
 ### Day 2 - Loop Constructs (4 programs)
-5. WhileLoopExample.java - Basic while loop demonstration
-6. NestedLoopFix.java - Nested while-do-while loop with break statement
-7. ContinueLoopExample.java - While loop with continue statement
-8. LabeledBreakExample.java - Labeled break statement for nested loops
+- WhileLoopExample.java - Basic while loop demonstration
+- NestedLoopFix.java - Nested while-do-while loop with break statement
+- ContinueLoopExample.java - While loop with continue statement
+- LabeledBreakExample.java - Labeled break for nested loop control
 
 ### Day 3 - Advanced Patterns & Number Theory (21 programs)
-9. DiscountCalculator.java - Tiered discount calculation program
-10. ShoppingFestivalDiscount.java - Shopping festival discounts with slabs
-11. SwitchFallThrough.java - Java switch statement fall-through demonstration
-10+1 NumberVerification.java - Square digit sum verification program
-11+1 HappyNumber.java - Happy number checker (Stable/Unstable determination)
-12 EndlessEnergyMachine.java - Alternative happy number program
-12+2 PrisonCells.java - Prisoner's escape challenge (perfect squares)
-12+3 MonthlySavingsChallenge.java - Monthly savings with daily increment calculation
-12+5 SecretNumberAuction.java - Charity auction ticket with highest digit total
-12+5+1 MysteriousExhibitionCounter.java - Digit sum transformation until single digit
-12+5+2 LockerCombination.java - Largest/smallest digit extraction and combination
-12+5+3 NumericalIdentityCard.java - Digit total verification for identity card acceptance
-12+5+4 ReverseNumber.java - Reverses an integer input by the user
-12+5+5 PrimeNumberOptimized.java - Prime number check with divisor printing and O(sqrt(n)) time complexity
-12+5+6 AdamNumber.java - Adam number check using static function with return type and argument
-12+5+7 PrimeRange.java - Find prime numbers between two range inputs
-12+5+8 SpiralPattern.java - Spiral number pattern using min of distances from edges
-12+5+9 SpiralMatrix.java - Spiral matrix number pattern with layer-based calculation
-12+5+10 RightTriangle.java - Right-angled triangle pattern (solid, left-aligned)
-12+5+11 HollowTriangle.java - Hollow right triangle pattern (borders only)
-12+5+12 SShapePattern.java - Letter S pattern using nested loops and conditional logic
-12+5+1+1 PrimeRangeV2.java - Prime number finder with static print method and no-argument call
-12+5+1+1+1 ReverseNumberRecursive1.java - Recursive reverse number with accumulator parameter
-12+5+1+1+1 ReverseNumberRecursive2.java - Recursive reverse number with static state
-12+5+1+1+1+1 DigitSumProduct.java - Digit sum vs digit product comparison program
-12+5+1+1+1+1 DigitprodComparison.java - Digit sum vs digit product comparison with single-pass algorithm
-12+5+1+1+1+1+1 DigitSumProductRecursive.java - Recursive digit sum vs product comparison program
+- DiscountCalculator.java - Tiered discount calculation
+- ShoppingFestivalDiscount.java - Shopping festival discounts
+- SwitchFallThrough.java - Java switch statement fall-through
+- NumberVerification.java - Square digit sum verification
+- HappyNumber.java - Happy number checker
+- EndlessEnergyMachine.java - Alternative happy number program
+- PrisonCells.java - Prisoner's escape challenge
+- MonthlySavingsChallenge.java - Monthly savings calculation
+- SecretNumberAuction.java - Charity auction ticket analysis
+- MysteriousExhibitionCounter.java - Digit sum transformation
+- LockerCombination.java - Largest/smallest digit extraction
+- NumericalIdentityCard.java - Digit total verification
+- ReverseNumber.java - Reverses an integer input
+- PrimeNumberOptimized.java - Prime check with O(sqrt(n))
+- AdamNumber.java - Adam number check
+- PrimeRange.java - Find primes in a range
+- SpiralPattern.java - Spiral number pattern
+- SpiralMatrix.java - Spiral matrix number pattern
+- RightTriangle.java - Right-angled triangle pattern
+- HollowTriangle.java - Hollow right triangle pattern
+- SShapePattern.java - Letter S pattern
 
 ### Day 4 - Spiral Patterns & Matrix Operations (7 programs)
-- AncientTempleStaircase.java - Recursive staircase lamp calculation program
-- SpiralPattern.java - Spiral number pattern using min of distances from edges
-- SpiralMatrix.java - Spiral matrix number pattern with layer-based calculation
-- RightTriangle.java - Right-angled triangle pattern (solid, left-aligned)
-- HollowTriangle.java - Hollow right triangle pattern (borders only)
-- SShapePattern.java - Letter S pattern using nested loops and conditional logic
+- SpiralPattern.java - Spiral number pattern
+- SpiralMatrix.java - Spiral matrix number pattern
+- RightTriangle.java - Right-angled triangle pattern
+- HollowTriangle.java - Hollow right triangle pattern
+- SShapePattern.java - Letter S pattern
 
 ### Day 5 - Recursive Methods (3 programs)
-- AncientTempleStaircase.java - Recursive staircase lamp calculation program
-- ReverseNumberRecursive1.java - Recursive reverse number with accumulator parameter
-- ReverseNumberRecursive2.java - Recursive reverse number with static state
-- DigitSumProductRecursive.java - Recursive digit sum vs product comparison program
+- AncientTempleStaircase.java - Recursive staircase lamp calculation
+- FibonacciMemoization.java - Fibonacci with memoization
+- ArmstrongNumber.java - Armstrong number check
+- PalindromeNumber.java - Palindrome number check
 
 ---
 
-## Progress Tracking
+## Repository Structure
 
-| Day | Programs | Status |
-|------|----------|--------|
-| Day 1 | 4 programs | Complete |
-| Day 2 | 4 programs | Complete |
-| Day 3 | 21 programs | Complete |
-| Day 4 | 7 programs | Complete |
-| Day 5 | 3 programs | Complete |
-| **TOTAL** | **33 programs** | **Complete** |
-
----
-
-## Program List (All 33 programs)
-
-1. Main.java - Even/Odd checker
-2. PlacementChecker.java - Even/Odd checker with descriptive class name
-3. NestedIfDivision.java - Nested if for division and quotient check
-4. IfElseLadder.java - If-else ladder equivalent to switch statement
-5. WhileLoopExample.java - Basic while loop demonstration
-6. NestedLoopFix.java - Nested while-do-while loop with break statement
-7. ContinueLoopExample.java - While loop with continue statement
-8. LabeledBreakExample.java - Labeled break statement for nested loops
-9. DiscountCalculator.java - Tiered discount calculation program
-10. ShoppingFestivalDiscount.java - Shopping festival discounts with slabs
-11. SwitchFallThrough.java - Java switch statement fall-through demonstration
-10+1 NumberVerification.java - Square digit sum verification program
-11+1 HappyNumber.java - Happy number checker (Stable/Unstable determination)
-12 EndlessEnergyMachine.java - Alternative happy number program
-12+2 PrisonCells.java - Prisoner's escape challenge (perfect squares)
-12+3 MonthlySavingsChallenge.java - Monthly savings with daily increment calculation
-12+5 SecretNumberAuction.java - Charity auction ticket with highest digit total
-12+5+1 MysteriousExhibitionCounter.java - Digit sum transformation until single digit
-12+5+2 LockerCombination.java - Largest/smallest digit extraction and combination
-12+5+3 NumericalIdentityCard.java - Digit total verification for identity card acceptance
-12+5+4 ReverseNumber.java - Reverses an integer input by the user
-12+5+5 PrimeNumberOptimized.java - Prime number check with divisor printing and O(sqrt(n)) time complexity
-12+5+6 AdamNumber.java - Adam number check using static function with return type and argument
-12+5+7 PrimeRange.java - Find prime numbers between two range inputs
-12+5+8 SpiralPattern.java - Spiral number pattern using min of distances from edges
-12+5+9 SpiralMatrix.java - Spiral matrix number pattern with layer-based calculation
-12+5+10 RightTriangle.java - Right-angled triangle pattern (solid, left-aligned)
-12+5+11 HollowTriangle.java - Hollow right triangle pattern (borders only)
-12+5+12 SShapePattern.java - Letter S pattern using nested loops and conditional logic
-12+5+1+1 PrimeRangeV2.java - Prime number finder with static print method and no-argument call
-12+5+1+1+1 ReverseNumberRecursive1.java - Recursive reverse number with accumulator parameter
-12+5+1+1+1 ReverseNumberRecursive2.java - Recursive reverse number with static state
-12+5+1+1+1+1 DigitSumProduct.java - Digit sum vs digit product comparison program
-12+5+1+1+1+1 DigitprodComparison.java - Digit sum vs digit product comparison with single-pass algorithm
-12+5+1+1+1+1+1 DigitSumProductRecursive.java - Recursive digit sum vs product comparison program
-13 AncientTempleStaircase.java - Recursive staircase lamp calculation program
-14 ReverseNumberRecursive1.java - Recursive reverse number with accumulator parameter
-15 ReverseNumberRecursive2.java - Recursive reverse number with static state
-16 DigitSumProductRecursive.java - Recursive digit sum vs product comparison program
+- **Total Programs**: 33 Java files
+- **Date Range**: From initial commit to FibonacciMemoization.java
+- **Topics Covered**: Control structures, loops, number theory, patterns, recursion
 
 ---
 
@@ -129,6 +91,20 @@ java ProgramName
 
 Input is typically provided via standard input (console), and output is displayed in the console.
 
+### Sample Commands:
+
+```bash
+javac Main.java
+java Main
+
+# Example input: 8
+# Output: even
+
+java HappyNumber.java
+# Input: 19
+# Output: Stable
+```
+
 ---
 
 ## Repository
@@ -138,11 +114,11 @@ All programs are available at:
 
 ---
 
-This repository contains 33 Java programs organized by day, covering topics from basic control structures to recursive methods and pattern printing. Each program is designed to help understand fundamental Java programming concepts.
+*This repository contains 33 Java programs organized by learning progression, covering fundamental programming concepts to advanced recursive algorithms.*
 
 ---
 
-*Last updated: AncientTempleStaircase.java added*
+*Last updated: FibonacciMemoization.java added*
 
 ---
 
