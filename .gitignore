@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java
+*.class
+*.jar
+*.war
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
