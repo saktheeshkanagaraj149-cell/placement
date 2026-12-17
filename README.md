@@ -62,7 +62,7 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (10 programs)
+### Day 6 - Advanced Number Programs (11 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
@@ -73,6 +73,7 @@ This repository contains Java programs organized by learning progression, coveri
 - TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force O(n²))
 - TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 - TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
+- SegregateZerosOnes.java - Array segregation moving non-zero elements to front
 
 ---
 
@@ -85,8 +86,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 10 programs | Complete |
-| **TOTAL** | **40 programs** | **Complete** |
+| Day 6 | 11 programs | Complete |
+| **TOTAL** | **41 programs** | **Complete** |
 
 ---
 
@@ -135,6 +136,7 @@ This repository contains Java programs organized by learning progression, coveri
 41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force)
 42. TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 43. TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
+44. SegregateZerosOnes.java - Array segregation moving non-zero elements to front
 
 ---
 
@@ -189,7 +191,7 @@ All programs are available at:
 - **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java, TrappingRainWaterTwoPointer.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java, TrappingRainWaterTwoPointer.java, SegregateZerosOnes.java
 
 ---
 
