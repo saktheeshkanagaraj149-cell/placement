@@ -8,7 +8,7 @@ This repository contains Java programs organized by learning progression, coveri
 - **License**: MIT
 - **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: TrappingRainWaterOpt.java added (O(n) optimization)
+- **Last Updated**: TrappingRainWaterTwoPointer.java added (two-pointer O(n) single pass)
 
 ---
 
@@ -62,7 +62,7 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (9 programs)
+### Day 6 - Advanced Number Programs (10 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
@@ -72,6 +72,7 @@ This repository contains Java programs organized by learning progression, coveri
 - RobotCommunicationSystem.java - Convert decimal to binary representation
 - TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force O(n²))
 - TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
+- TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
 
 ---
 
@@ -84,8 +85,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 9 programs | Complete |
-| **TOTAL** | **39 programs** | **Complete** |
+| Day 6 | 10 programs | Complete |
+| **TOTAL** | **40 programs** | **Complete** |
 
 ---
 
@@ -133,6 +134,7 @@ This repository contains Java programs organized by learning progression, coveri
 40. RobotCommunicationSystem.java - Convert decimal to binary representation
 41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force)
 42. TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
+43. TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
 
 ---
 
@@ -187,7 +189,7 @@ All programs are available at:
 - **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java, TrappingRainWaterTwoPointer.java
 
 ---
 
