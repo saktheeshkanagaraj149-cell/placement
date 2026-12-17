@@ -66,7 +66,7 @@ This repository contains Java programs organized by learning progression, coveri
 - KiteMaximum.java - k-th maximum value in an array
 - Day6Numbers.java - Numbers ending with specific digit and sum calculation
 - LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
-- MountainClimbingChallenge.java - Count ways to climb staircase using memoization
+- MountainClimbing.java - Count ways to climb staircase using recursion
 - RobotCommunicationSystem.java - Convert decimal to binary representation
 
 ---
@@ -125,7 +125,7 @@ This repository contains Java programs organized by learning progression, coveri
 36. KiteMaximum.java - k-th maximum value in an array
 37. Day6Numbers.java - Numbers ending with specific digit and sum calculation
 38. LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
-39. MountainClimbingChallenge.java - Count ways to climb staircase using memoization
+39. MountainClimbing.java - Count ways to climb staircase using recursion
 40. RobotCommunicationSystem.java - Convert decimal to binary representation
 
 ---
@@ -181,7 +181,7 @@ All programs are available at:
 - **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbingChallenge.java, RobotCommunicationSystem.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java
 
 ---
 
