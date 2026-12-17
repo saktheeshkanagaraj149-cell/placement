@@ -8,7 +8,7 @@ This repository contains Java programs organized by learning progression, coveri
 - **License**: MIT
 - **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: TrappingRainWater.java added
+- **Last Updated**: TrappingRainWaterOpt.java added (O(n) optimization)
 
 ---
 
@@ -62,7 +62,7 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (8 programs)
+### Day 6 - Advanced Number Programs (9 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
@@ -70,7 +70,8 @@ This repository contains Java programs organized by learning progression, coveri
 - LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
 - MountainClimbing.java - Count ways to climb staircase using recursion
 - RobotCommunicationSystem.java - Convert decimal to binary representation
-- TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars
+- TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force O(n²))
+- TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 
 ---
 
@@ -83,8 +84,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 8 programs | Complete |
-| **TOTAL** | **38 programs** | **Complete** |
+| Day 6 | 9 programs | Complete |
+| **TOTAL** | **39 programs** | **Complete** |
 
 ---
 
@@ -130,7 +131,8 @@ This repository contains Java programs organized by learning progression, coveri
 38. LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
 39. MountainClimbing.java - Count ways to climb staircase using recursion
 40. RobotCommunicationSystem.java - Convert decimal to binary representation
-41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars
+41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force)
+42. TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 
 ---
 
@@ -185,7 +187,7 @@ All programs are available at:
 - **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java
 
 ---
 
