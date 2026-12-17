@@ -60,7 +60,7 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (7 programs)
+### Day 6 - Advanced Number Programs (8 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
@@ -68,6 +68,7 @@ This repository contains Java programs organized by learning progression, coveri
 - LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
 - MountainClimbing.java - Count ways to climb staircase using recursion
 - RobotCommunicationSystem.java - Convert decimal to binary representation
+- TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars
 
 ---
 
@@ -80,8 +81,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 7 programs | Complete |
-| **TOTAL** | **37 programs** | **Complete** |
+| Day 6 | 8 programs | Complete |
+| **TOTAL** | **38 programs** | **Complete** |
 
 ---
 
@@ -127,6 +128,7 @@ This repository contains Java programs organized by learning progression, coveri
 38. LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
 39. MountainClimbing.java - Count ways to climb staircase using recursion
 40. RobotCommunicationSystem.java - Convert decimal to binary representation
+41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars
 
 ---
 
@@ -169,8 +171,8 @@ All programs are available at:
 - **Day 3**: 21 programs - Complete
 - **Day 4**: 7 programs - Complete
 - **Day 5**: 3 programs - Complete
-- **Day 6**: 7 programs - Complete
-- **TOTAL**: 37 Java programs - Complete
+- **Day 6**: 8 programs - Complete
+- **TOTAL**: 38 Java programs - Complete
 
 ---
 
@@ -181,7 +183,7 @@ All programs are available at:
 - **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java
 
 ---
 
