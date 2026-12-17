@@ -4,9 +4,11 @@ This repository contains Java programs organized by learning progression, coveri
 
 ## Repository Overview
 
-- **Total Programs**: 37 Java files
+- **Total Programs**: 38 Java files
+- **License**: MIT
+- **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: RobotCommunicationSystem.java added
+- **Last Updated**: TrappingRainWater.java added
 
 ---
 
