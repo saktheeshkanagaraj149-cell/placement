@@ -4,9 +4,9 @@ This repository contains Java programs organized by learning progression, coveri
 
 ## Repository Overview
 
-- **Total Programs**: 35 Java files
+- **Total Programs**: 37 Java files
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: KiteMaximum.java added
+- **Last Updated**: RobotCommunicationSystem.java added
 
 ---
 
@@ -60,12 +60,14 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (5 programs)
+### Day 6 - Advanced Number Programs (7 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
 - Day6Numbers.java - Numbers ending with specific digit and sum calculation
 - LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
+- MountainClimbingChallenge.java - Count ways to climb staircase using memoization
+- RobotCommunicationSystem.java - Convert decimal to binary representation
 
 ---
 
@@ -78,12 +80,12 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 5 programs | Complete |
-| **TOTAL** | **35 programs** | **Complete** |
+| Day 6 | 7 programs | Complete |
+| **TOTAL** | **37 programs** | **Complete** |
 
 ---
 
-## Program List (All 35 programs)
+## Program List (All 37 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -123,6 +125,8 @@ This repository contains Java programs organized by learning progression, coveri
 36. KiteMaximum.java - k-th maximum value in an array
 37. Day6Numbers.java - Numbers ending with specific digit and sum calculation
 38. LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
+39. MountainClimbingChallenge.java - Count ways to climb staircase using memoization
+40. RobotCommunicationSystem.java - Convert decimal to binary representation
 
 ---
 
@@ -165,8 +169,8 @@ All programs are available at:
 - **Day 3**: 21 programs - Complete
 - **Day 4**: 7 programs - Complete
 - **Day 5**: 3 programs - Complete
-- **Day 6**: 5 programs - Complete
-- **TOTAL**: 35 Java programs - Complete
+- **Day 6**: 7 programs - Complete
+- **TOTAL**: 37 Java programs - Complete
 
 ---
 
@@ -174,11 +178,11 @@ All programs are available at:
 
 - **Control Structures**: Main.java, PlacementChecker.java, IfElseLadder.java
 - **Loop Constructs**: WhileLoopExample.java, NestedLoopFix.java, ContinueLoopExample.java, LabeledBreakExample.java
-- **Number Theory & Algorithms**: DiscountCalculator.java through KiteMaximum.java
+- **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
 - **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
 - **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java
+- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbingChallenge.java, RobotCommunicationSystem.java
 
 ---
 
-*Last update: KiteMaximum.java added*
+*Last update: RobotCommunicationSystem.java added*
