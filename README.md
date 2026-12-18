@@ -77,10 +77,11 @@ This repository contains Java programs organized by learning progression, coveri
 - SupermarketSales.java - Supermarket sales investigation: days exceeding average
 - MuseumMissingArtifact.java - Museum missing artifact: find the identification number
 
-### Day 7 - Advanced Algorithms (3 programs)
+### Day 7 - Advanced Algorithms (4 programs)
 - MuseumArtifactDay7.java - The Museum's Missing Artifact: find missing artifact identification number using arithmetic series formula
 - SecretVotingInvestigation.java - The Secret Voting Investigation: find candidate with strictly more than half votes
 - MatrixUpperLowerSum.java - Matrix upper and lower triangular sum calculation from square matrix
+- MatrixColumnWisePrint.java - Matrix column-wise printing from row-column input
 
 ---
 
@@ -94,8 +95,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
-| Day 7 | 3 programs | Complete |
-| **TOTAL** | **49 programs** | **Complete** |
+| Day 7 | 4 programs | Complete |
+| **TOTAL** | **50 programs** | **Complete** |
 
 ---
 
@@ -150,6 +151,7 @@ This repository contains Java programs organized by learning progression, coveri
 47. MuseumArtifactDay7.java - The Museum's Missing Artifact: find missing artifact identification number using arithmetic series formula
 48. SecretVotingInvestigation.java - The Secret Voting Investigation: find candidate with strictly more than half votes
 49. MatrixUpperLowerSum.java - Matrix upper and lower triangular sum calculation from square matrix
+50. MatrixColumnWisePrint.java - Matrix column-wise printing from row-column input
 ---
 
 ## How to Run
