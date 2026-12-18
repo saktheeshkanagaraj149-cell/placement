@@ -87,6 +87,13 @@ This repository contains Java programs organized by learning progression, coveri
 - NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 - RottingOranges.java - LeetCode 994 Rotting Oranges: minimum minutes to rot all fresh oranges
 
+### Day 8 - Homework Tasks (5 programs)
+- HistoricalTemperatureInvestigation.java - The Historical Temperature Investigation: next warmer day using monotonic stack
+- EmergencyWaterStorage.java - The Emergency Water Storage Facility: maximum enclosed area using two pointers
+- RailwayCargoLoading.java - The Railway Cargo Loading Challenge: minimum train capacity using binary search
+- InternationalArtExhibition.java - The International Art Exhibition: matrix rotation 90° clockwise in-place
+- RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
+
 ---
 
 ## Progress Tracking
@@ -100,7 +107,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
-| **TOTAL** | **54 programs** | **Complete** |
+| Day 8 | 5 programs | Complete |
+| **TOTAL** | **59 programs** | **Complete** |
 
 ---
 
@@ -160,6 +168,11 @@ This repository contains Java programs organized by learning progression, coveri
 52. NumberOfIslands.java - The Ocean Exploration Mission: count number of islands using DFS (4-directional)
 53. NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 54. RottingOranges.java - LeetCode 994 Rotting Oranges: minimum minutes to rot all fresh oranges
+55. HistoricalTemperatureInvestigation.java - The Historical Temperature Investigation: next warmer day using monotonic stack
+56. EmergencyWaterStorage.java - The Emergency Water Storage Facility: maximum enclosed area using two pointers
+57. RailwayCargoLoading.java - The Railway Cargo Loading Challenge: minimum train capacity using binary search
+58. InternationalArtExhibition.java - The International Art Exhibition: matrix rotation 90° clockwise in-place
+59. RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
 ---
 
 ## How to Run
