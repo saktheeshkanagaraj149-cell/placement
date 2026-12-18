@@ -4,11 +4,11 @@ This repository contains Java programs organized by learning progression, coveri
 
 ## Repository Overview
 
-- **Total Programs**: 43 Java files
+- **Total Programs**: 44 Java files
 - **License**: MIT
 - **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: SupermarketSales.java and MuseumMissingArtifact.java added
+- **Last Updated**: MuseumArtifactDay7.java added (Day 7)
 
 ---
 
@@ -77,6 +77,9 @@ This repository contains Java programs organized by learning progression, coveri
 - SupermarketSales.java - Supermarket sales investigation: days exceeding average
 - MuseumMissingArtifact.java - Museum missing artifact: find the identification number
 
+### Day 7 - Advanced Algorithms (1 program)
+- MuseumArtifactDay7.java - The Museum's Missing Artifact: find missing artifact identification number using arithmetic series formula
+
 ---
 
 ## Progress Tracking
@@ -89,7 +92,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
-| **TOTAL** | **46 programs** | **Complete** |
+| Day 7 | 1 program | Complete |
+| **TOTAL** | **47 programs** | **Complete** |
 
 ---
 
@@ -141,6 +145,7 @@ This repository contains Java programs organized by learning progression, coveri
 44. SegregateZerosOnes.java - Array segregation moving non-zero elements to front
 45. SupermarketSales.java - Supermarket sales investigation: days exceeding average
 46. MuseumMissingArtifact.java - Museum missing artifact: find the identification number
+47. MuseumArtifactDay7.java - The Museum's Missing Artifact: find missing artifact identification number using arithmetic series formula
 ---
 
 ## How to Run
