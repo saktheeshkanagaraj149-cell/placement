@@ -77,13 +77,14 @@ This repository contains Java programs organized by learning progression, coveri
 - SupermarketSales.java - Supermarket sales investigation: days exceeding average
 - MuseumMissingArtifact.java - Museum missing artifact: find the identification number
 
-### Day 7 - Advanced Algorithms (6 programs)
+### Day 7 - Advanced Algorithms (7 programs)
 - MuseumArtifactDay7.java - The Museum's Missing Artifact: find missing artifact identification number using arithmetic series formula
 - SecretVotingInvestigation.java - The Secret Voting Investigation: find candidate with strictly more than half votes
 - MatrixUpperLowerSum.java - Matrix upper and lower triangular sum calculation from square matrix
 - MatrixColumnWisePrint.java - Matrix column-wise printing from row-column input
 - MuseumsRotatingDisplay.java - Museum's Rotating Display: matrix transpose maintaining original order
-- NumberOfIslands.java - The Ocean Exploration Mission: count number of islands using DFS
+- NumberOfIslands.java - The Ocean Exploration Mission: count number of islands using DFS (4-directional)
+- NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 
 ---
 
@@ -97,8 +98,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
-| Day 7 | 6 programs | Complete |
-| **TOTAL** | **52 programs** | **Complete** |
+| Day 7 | 7 programs | Complete |
+| **TOTAL** | **53 programs** | **Complete** |
 
 ---
 
@@ -155,7 +156,8 @@ This repository contains Java programs organized by learning progression, coveri
 49. MatrixUpperLowerSum.java - Matrix upper and lower triangular sum calculation from square matrix
 50. MatrixColumnWisePrint.java - Matrix column-wise printing from row-column input
 51. MuseumsRotatingDisplay.java - Museum's Rotating Display: matrix transpose maintaining original order
-52. NumberOfIslands.java - The Ocean Exploration Mission: count number of islands using DFS
+52. NumberOfIslands.java - The Ocean Exploration Mission: count number of islands using DFS (4-directional)
+53. NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 ---
 
 ## How to Run
