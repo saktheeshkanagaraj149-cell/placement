@@ -4,11 +4,11 @@ This repository contains Java programs organized by learning progression, coveri
 
 ## Repository Overview
 
-- **Total Programs**: 38 Java files
+- **Total Programs**: 43 Java files
 - **License**: MIT
 - **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: TrappingRainWaterTwoPointer.java added (two-pointer O(n) single pass)
+- **Last Updated**: SupermarketSales.java and MuseumMissingArtifact.java added
 
 ---
 
@@ -62,7 +62,7 @@ This repository contains Java programs organized by learning progression, coveri
 - ArmstrongNumber.java - Armstrong number check using recursion
 - PalindromeNumber.java - Palindrome number check using recursion
 
-### Day 6 - Advanced Number Programs (11 programs)
+### Day 6 - Advanced Number Programs (13 programs)
 - SecondMax.java - Second maximum value in an array
 - SecondMaxValue.java - Second maximum value in an array (alternative implementation)
 - KiteMaximum.java - k-th maximum value in an array
@@ -74,6 +74,8 @@ This repository contains Java programs organized by learning progression, coveri
 - TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 - TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
 - SegregateZerosOnes.java - Array segregation moving non-zero elements to front
+- SupermarketSales.java - Supermarket sales investigation: days exceeding average
+- MuseumMissingArtifact.java - Museum missing artifact: find the identification number
 
 ---
 
@@ -86,8 +88,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 3 | 21 programs | Complete |
 | Day 4 | 7 programs | Complete |
 | Day 5 | 3 programs | Complete |
-| Day 6 | 11 programs | Complete |
-| **TOTAL** | **41 programs** | **Complete** |
+| Day 6 | 13 programs | Complete |
+| **TOTAL** | **46 programs** | **Complete** |
 
 ---
 
@@ -137,7 +139,8 @@ This repository contains Java programs organized by learning progression, coveri
 42. TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 43. TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
 44. SegregateZerosOnes.java - Array segregation moving non-zero elements to front
-
+45. SupermarketSales.java - Supermarket sales investigation: days exceeding average
+46. MuseumMissingArtifact.java - Museum missing artifact: find the identification number
 ---
 
 ## How to Run
