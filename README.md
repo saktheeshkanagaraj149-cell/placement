@@ -87,7 +87,7 @@ This repository contains Java programs organized by learning progression, coveri
 - NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 - RottingOranges.java - LeetCode 994 Rotting Oranges: minimum minutes to rot all fresh oranges
 
-### Day 8 - Advanced Programs (7 programs)
+### Day 8 - Advanced Programs (8 programs)
 - HistoricalTemperatureInvestigation.java - The Historical Temperature Investigation: next warmer day using monotonic stack
 - EmergencyWaterStorage.java - The Emergency Water Storage Facility: maximum enclosed area using two pointers
 - RailwayCargoLoading.java - The Railway Cargo Loading Challenge: minimum train capacity using binary search
@@ -95,6 +95,7 @@ This repository contains Java programs organized by learning progression, coveri
 - RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
 - PalindromeCheck.java - String palindrome checker
 - PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
+- FirstNonRepeatingCharacter.java - First non-repeating character identification
 
 ---
 
@@ -109,7 +110,7 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
-| **TOTAL** | **61 programs** | **Complete** |
+| **TOTAL** | **62 programs** | **Complete** |
 
 ---
 
@@ -176,6 +177,8 @@ This repository contains Java programs organized by learning progression, coveri
 59. RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
 60. PalindromeCheck.java - String palindrome checker
 61. PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
+62. FirstNonRepeatingCharacter.java - First non-repeating character identification
+
 ---
 
 ## How to Run
