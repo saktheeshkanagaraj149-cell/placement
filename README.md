@@ -87,12 +87,13 @@ This repository contains Java programs organized by learning progression, coveri
 - NumberOfIslandsDiagonal.java - The Ocean Exploration Mission: count number of islands using DFS (8-directional with diagonals)
 - RottingOranges.java - LeetCode 994 Rotting Oranges: minimum minutes to rot all fresh oranges
 
-### Day 8 - Homework Tasks (5 programs)
+### Day 8 - Homework Tasks (6 programs)
 - HistoricalTemperatureInvestigation.java - The Historical Temperature Investigation: next warmer day using monotonic stack
 - EmergencyWaterStorage.java - The Emergency Water Storage Facility: maximum enclosed area using two pointers
 - RailwayCargoLoading.java - The Railway Cargo Loading Challenge: minimum train capacity using binary search
 - InternationalArtExhibition.java - The International Art Exhibition: matrix rotation 90° clockwise in-place
 - RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
+- PalindromeCheck.java - String palindrome checker
 
 ---
 
@@ -107,8 +108,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
-| Day 8 | 5 programs | Complete |
-| **TOTAL** | **59 programs** | **Complete** |
+| Day 8 | 6 programs | Complete |
+| **TOTAL** | **60 programs** | **Complete** |
 
 ---
 
@@ -173,6 +174,7 @@ This repository contains Java programs organized by learning progression, coveri
 57. RailwayCargoLoading.java - The Railway Cargo Loading Challenge: minimum train capacity using binary search
 58. InternationalArtExhibition.java - The International Art Exhibition: matrix rotation 90° clockwise in-place
 59. RobotsWarehouseExploration.java - The Robot's Warehouse Exploration: spiral matrix traversal
+60. PalindromeCheck.java - String palindrome checker
 ---
 
 ## How to Run
