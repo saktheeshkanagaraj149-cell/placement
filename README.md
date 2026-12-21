@@ -4,11 +4,11 @@ This repository contains Java programs organized by learning progression, coveri
 
 ## Repository Overview
 
-- **Total Programs**: 44 Java files
+- **Total Programs**: 65 Java files
 - **License**: MIT
 - **Code of Conduct**: Contributor Covenant 2.0
 - **Repository**: `https://github.com/saktheeshkanagaraj149-cell/placement.git`
-- **Last Updated**: MuseumArtifactDay7.java added (Day 7)
+- **Last Updated**: PangramCheckLowComplexity.java added
 
 ---
 
@@ -60,7 +60,6 @@ This repository contains Java programs organized by learning progression, coveri
 - AncientTempleStaircase.java - Recursive staircase lamp calculation
 - FibonacciMemoization.java - Fibonacci sequence with memoization
 - ArmstrongNumber.java - Armstrong number check using recursion
-- PalindromeNumber.java - Palindrome number check using recursion
 
 ### Day 6 - Advanced Number Programs (13 programs)
 - SecondMax.java - Second maximum value in an array
@@ -99,7 +98,7 @@ This repository contains Java programs organized by learning progression, coveri
 
 ### Day 9 - String Programs (2 programs)
 - AnagramFrequency.java - Anagram check: determines if two words are anagrams
-- PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
+- PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
 
 ---
 
@@ -115,12 +114,12 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
 | Day 8 | 8 programs | Complete |
-| Day 9 | 4 programs | Complete |
-| **TOTAL** | **68 programs** | **Complete** |
+| Day 9 | 2 programs | Complete |
+| **TOTAL** | **65 programs** | **Complete** |
 
 ---
 
-## Program List (All 37 programs)
+## Program List (All 65 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -162,7 +161,7 @@ This repository contains Java programs organized by learning progression, coveri
 38. LuckyNumbers.java - Program to find numbers ending with a specific digit and calculate their sum
 39. MountainClimbing.java - Count ways to climb staircase using recursion
 40. RobotCommunicationSystem.java - Convert decimal to binary representation
-41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force)
+41. TrappingRainWater.java - Trapping rain water problem - calculate water trapped between bars (brute force O(n²))
 42. TrappingRainWaterOpt.java - Trapping rain water optimized O(n) solution using left/right max arrays
 43. TrappingRainWaterTwoPointer.java - Trapping rain water two-pointer O(n) solution single pass
 44. SegregateZerosOnes.java - Array segregation moving non-zero elements to front
@@ -185,7 +184,7 @@ This repository contains Java programs organized by learning progression, coveri
 61. PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 62. FirstNonRepeatingCharacter.java - First non-repeating character identification
 63. AnagramFrequency.java - Anagram check: determines if two words are anagrams
-64. PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
+64. PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
 
 ---
 
@@ -221,27 +220,4 @@ All programs are available at:
 
 ---
 
-## Progress Tracking
-
-- **Day 1**: 4 programs - Complete
-- **Day 2**: 4 programs - Complete
-- **Day 3**: 21 programs - Complete
-- **Day 4**: 7 programs - Complete
-- **Day 5**: 3 programs - Complete
-- **Day 6**: 8 programs - Complete
-- **TOTAL**: 38 Java programs - Complete
-
----
-
-## Program Categories
-
-- **Control Structures**: Main.java, PlacementChecker.java, IfElseLadder.java
-- **Loop Constructs**: WhileLoopExample.java, NestedLoopFix.java, ContinueLoopExample.java, LabeledBreakExample.java
-- **Number Theory & Algorithms**: DiscountCalculator.java through RobotCommunicationSystem.java
-- **Pattern Printing**: RightTriangle.java, HollowTriangle.java, SShapePattern.java, SpiralPattern.java, SpiralMatrix.java
-- **Practical Applications**: DiscountCalculator.java, ShoppingFestivalDiscount.java, NumberVerification.java
-- **Advanced Number Programs**: SecondMax.java, SecondMaxValue.java, KiteMaximum.java, Day6Numbers.java, LuckyNumbers.java, MountainClimbing.java, RobotCommunicationSystem.java, TrappingRainWater.java, TrappingRainWaterOpt.java, TrappingRainWaterTwoPointer.java, SegregateZerosOnes.java
-
----
-
-*Last update: RobotCommunicationSystem.java added*
+*Last update: PangramCheckLowComplexity.java added*
