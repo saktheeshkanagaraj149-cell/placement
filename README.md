@@ -114,8 +114,9 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
-| Day 9 | 2 programs | Complete |
-| **TOTAL** | **64 programs** | **Complete** |
+| Day 8 | 8 programs | Complete |
+| Day 9 | 4 programs | Complete |
+| **TOTAL** | **68 programs** | **Complete** |
 
 ---
 
