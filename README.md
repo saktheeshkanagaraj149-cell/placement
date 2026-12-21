@@ -97,6 +97,10 @@ This repository contains Java programs organized by learning progression, coveri
 - PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 - FirstNonRepeatingCharacter.java - First non-repeating character identification
 
+### Day 9 - String Programs (2 programs)
+- AnagramFrequency.java - Anagram check: determines if two words are anagrams
+- PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
+
 ---
 
 ## Progress Tracking
@@ -110,7 +114,8 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 5 | 3 programs | Complete |
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
-| **TOTAL** | **62 programs** | **Complete** |
+| Day 9 | 2 programs | Complete |
+| **TOTAL** | **64 programs** | **Complete** |
 
 ---
 
@@ -178,6 +183,8 @@ This repository contains Java programs organized by learning progression, coveri
 60. PalindromeCheck.java - String palindrome checker
 61. PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 62. FirstNonRepeatingCharacter.java - First non-repeating character identification
+63. AnagramFrequency.java - Anagram check: determines if two words are anagrams
+64. PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
 
 ---
 
