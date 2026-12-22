@@ -96,7 +96,7 @@ This repository contains Java programs organized by learning progression, coveri
 - PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 - FirstNonRepeatingCharacter.java - First non-repeating character identification
 
-### Day 9 - String & Homework Programs (13 programs)
+### Day 9 - String & Homework Programs (14 programs)
 - AnagramFrequency.java - Anagram check: determines if two words are anagrams
 - PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
 - PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
@@ -110,6 +110,7 @@ This repository contains Java programs organized by learning progression, coveri
 - MountainSignalNetwork.java - Homework (21/12/26): The Mountain Signal Transmission Network (leaders from right)
 - SatelliteMessageDecoder.java - Homework (21/12/26): The Satellite Communication Message Decoder (string expansion)
 - EmergencyResourceDistribution.java - Homework (21/12/26): The Emergency Resource Distribution Challenge (longest zero-sum subarray)
+- ElectricityBill.java - Constructor demo: parameterized constructor with slab-based bill calculation
 
 Homework Task Set (5 programs): The Historical Temperature Investigation, The Emergency Water Storage Facility, The Railway Cargo Loading Challenge, The International Art Exhibition, The Robot's Warehouse Exploration
 
@@ -127,12 +128,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
 | Day 8 | 8 programs | Complete |
-| Day 9 | 13 programs | Complete |
-| **TOTAL** | **76 programs** | **Complete** |
+| Day 9 | 14 programs | Complete |
+| **TOTAL** | **77 programs** | **Complete** |
 
 ---
 
-## Program List (All 76 programs)
+## Program List (All 77 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -210,6 +211,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 74. MountainSignalNetwork.java - The Mountain Signal Transmission Network
 75. SatelliteMessageDecoder.java - The Satellite Communication Message Decoder
 76. EmergencyResourceDistribution.java - The Emergency Resource Distribution Challenge
+77. ElectricityBill.java - Constructor demo: parameterized constructor with slab-based bill calculation
 
 ---
 
