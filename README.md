@@ -96,7 +96,7 @@ This repository contains Java programs organized by learning progression, coveri
 - PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 - FirstNonRepeatingCharacter.java - First non-repeating character identification
 
-### Day 9 - String & Homework Programs (8 programs)
+### Day 9 - String & Homework Programs (13 programs)
 - AnagramFrequency.java - Anagram check: determines if two words are anagrams
 - PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
 - PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
@@ -105,6 +105,11 @@ This repository contains Java programs organized by learning progression, coveri
 - EmergencyRescueMission.java - Homework: The Emergency Rescue Mission (projectile motion)
 - DigitalStorageCompression.java - Homework: The Digital Storage Compression (run-length encoding)
 - NewspaperPublishingError.java - Homework: The Newspaper Publishing Error (reverse word order)
+- SmartParkingRevenue.java - Homework (21/12/26): The Smart Parking Revenue System (slab-based revenue)
+- DigitalLibrarySecretCode.java - Homework (21/12/26): The Digital Library's Secret Identification Code (unique chars + removed count)
+- MountainSignalNetwork.java - Homework (21/12/26): The Mountain Signal Transmission Network (leaders from right)
+- SatelliteMessageDecoder.java - Homework (21/12/26): The Satellite Communication Message Decoder (string expansion)
+- EmergencyResourceDistribution.java - Homework (21/12/26): The Emergency Resource Distribution Challenge (longest zero-sum subarray)
 
 Homework Task Set (5 programs): The Historical Temperature Investigation, The Emergency Water Storage Facility, The Railway Cargo Loading Challenge, The International Art Exhibition, The Robot's Warehouse Exploration
 
@@ -122,12 +127,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
 | Day 8 | 8 programs | Complete |
-| Day 9 | 8 programs | Complete |
-| **TOTAL** | **71 programs** | **Complete** |
+| Day 9 | 13 programs | Complete |
+| **TOTAL** | **76 programs** | **Complete** |
 
 ---
 
-## Program List (All 71 programs)
+## Program List (All 76 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -200,6 +205,11 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 69. DigitalStorageCompression.java - Homework: The Digital Storage Compression (run-length encoding)
 70. NewspaperPublishingError.java - Homework: The Newspaper Publishing Error (reverse word order)
 71. CharacterCounter.java - Character frequency counter (upper, lower, digits, spaces, special)
+72. SmartParkingRevenue.java - The Smart Parking Revenue System (slab-based revenue)
+73. DigitalLibrarySecretCode.java - The Digital Library's Secret Identification Code
+74. MountainSignalNetwork.java - The Mountain Signal Transmission Network
+75. SatelliteMessageDecoder.java - The Satellite Communication Message Decoder
+76. EmergencyResourceDistribution.java - The Emergency Resource Distribution Challenge
 
 ---
 
