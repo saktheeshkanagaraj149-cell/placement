@@ -96,9 +96,17 @@ This repository contains Java programs organized by learning progression, coveri
 - PalindromeTwoPointer.java - String palindrome checker (two-pointer approach)
 - FirstNonRepeatingCharacter.java - First non-repeating character identification
 
-### Day 9 - String Programs (2 programs)
+### Day 9 - String & Homework Programs (8 programs)
 - AnagramFrequency.java - Anagram check: determines if two words are anagrams
+- PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
 - PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
+- PalindromeRearrangement.java - Palindrome rearrangement: checks and builds a palindrome arrangement
+- WarehouseWeightInspection.java - Homework: The Warehouse Weight Inspection (array recursion)
+- EmergencyRescueMission.java - Homework: The Emergency Rescue Mission (projectile motion)
+- DigitalStorageCompression.java - Homework: The Digital Storage Compression (run-length encoding)
+- NewspaperPublishingError.java - Homework: The Newspaper Publishing Error (reverse word order)
+
+Homework Task Set (5 programs): The Historical Temperature Investigation, The Emergency Water Storage Facility, The Railway Cargo Loading Challenge, The International Art Exhibition, The Robot's Warehouse Exploration
 
 ---
 
@@ -114,12 +122,12 @@ This repository contains Java programs organized by learning progression, coveri
 | Day 6 | 13 programs | Complete |
 | Day 7 | 8 programs | Complete |
 | Day 8 | 8 programs | Complete |
-| Day 9 | 2 programs | Complete |
-| **TOTAL** | **65 programs** | **Complete** |
+| Day 9 | 8 programs | Complete |
+| **TOTAL** | **71 programs** | **Complete** |
 
 ---
 
-## Program List (All 65 programs)
+## Program List (All 71 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -185,6 +193,13 @@ This repository contains Java programs organized by learning progression, coveri
 62. FirstNonRepeatingCharacter.java - First non-repeating character identification
 63. AnagramFrequency.java - Anagram check: determines if two words are anagrams
 64. PangramCheckLowComplexity.java - Pangram checker with low time complexity O(N)
+65. PangramChecker.java - Pangram check: determines if a string contains all 26 letters of the alphabet
+66. PalindromeRearrangement.java - Palindrome rearrangement: checks and builds a palindrome arrangement
+67. WarehouseWeightInspection.java - Homework: The Warehouse Weight Inspection (array recursion)
+68. EmergencyRescueMission.java - Homework: The Emergency Rescue Mission (projectile motion)
+69. DigitalStorageCompression.java - Homework: The Digital Storage Compression (run-length encoding)
+70. NewspaperPublishingError.java - Homework: The Newspaper Publishing Error (reverse word order)
+71. CharacterCounter.java - Character frequency counter (upper, lower, digits, spaces, special)
 
 ---
 
