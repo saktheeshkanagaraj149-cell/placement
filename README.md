@@ -113,9 +113,10 @@ This repository contains Java programs organized by learning progression, coveri
 
 Homework Task Set (5 programs): The Historical Temperature Investigation, The Emergency Water Storage Facility, The Railway Cargo Loading Challenge, The International Art Exhibition, The Robot's Warehouse Exploration
 
-### Day 10 - OOP & Constructors (2 programs)
+### Day 10 - OOP & Constructors (3 programs)
 - ElectricityBill.java - Constructor demo: parameterized constructor with slab-based bill calculation
 - StaticMethodDemo.java - Static method demo: Sample1.displayBill() called from Sample.main
+- ManufacturingEstimatorDemo.java - Method overloading demo: shape-based manufacturing cost estimator (square, rectangle, circle)
 
 ---
 
@@ -132,12 +133,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 7 | 8 programs | Complete |
 | Day 8 | 8 programs | Complete |
 | Day 9 | 13 programs | Complete |
-| Day 10 | 2 programs | Complete |
-| **TOTAL** | **78 programs** | **Complete** |
+| Day 10 | 3 programs | Complete |
+| **TOTAL** | **79 programs** | **Complete** |
 
 ---
 
-## Program List (All 78 programs)
+## Program List (All 79 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -217,6 +218,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 76. EmergencyResourceDistribution.java - The Emergency Resource Distribution Challenge
 77. ElectricityBill.java - Constructor demo: parameterized constructor with slab-based bill calculation
 78. StaticMethodDemo.java - Static method demo: Sample1.displayBill() called from Sample.main
+79. ManufacturingEstimatorDemo.java - Method overloading demo: shape-based manufacturing cost estimator
 
 ---
 
