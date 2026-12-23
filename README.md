@@ -126,11 +126,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System (constructor overloading and chaining)
 - ComputerConfigurationDemo.java - The Customized Computer Configuration System (constructor overloading and copy constructor)
 
-### Day 12 - OOP: Constructors, Overloading & Inheritance (4 programs)
+### Day 12 - OOP: Constructors, Overloading & Inheritance (5 programs)
 - BankConstructorOverloading.java - Bank balance display using default and parameterized constructors
 - InheritanceDemo.java - Inheritance demo: Rect extends Circle (inherited methods + own methods)
 - SuperKeywordDemo.java - super keyword demo: Rect constructor calls parent Circle constructor via super(r)
 - MethodOverridingDemo.java - Method overriding demo: Rect overrides print() and calls super.print()
+- FinalKeywordDemo.java - final class demo: cannot inherit from final Circle (compiler error documented)
 
 ---
 
@@ -149,12 +150,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 9 | 13 programs | Complete |
 | Day 10 | 4 programs | Complete |
 | Day 11 | 5 programs | Complete |
-| Day 12 | 4 programs | Complete |
-| **TOTAL** | **89 programs** | **Complete** |
+| Day 12 | 5 programs | Complete |
+| **TOTAL** | **90 programs** | **Complete** |
 
 ---
 
-## Program List (All 89 programs)
+## Program List (All 90 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -245,6 +246,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 87. InheritanceDemo.java - Inheritance demo: Rect extends Circle (inherited methods + own methods)
 88. SuperKeywordDemo.java - super keyword demo: Rect constructor calls parent Circle constructor via super(r)
 89. MethodOverridingDemo.java - Method overriding demo: Rect overrides print() and calls super.print()
+90. FinalKeywordDemo.java - final class demo: cannot inherit from final Circle (compiler error documented)
 
 ---
 
