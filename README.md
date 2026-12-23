@@ -126,6 +126,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System (constructor overloading and chaining)
 - ComputerConfigurationDemo.java - The Customized Computer Configuration System (constructor overloading and copy constructor)
 
+### Day 12 - Constructor Overloading (1 program)
+- BankConstructorOverloading.java - Bank balance display using default and parameterized constructors
+
 ---
 
 ## Progress Tracking
@@ -143,11 +146,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 9 | 13 programs | Complete |
 | Day 10 | 4 programs | Complete |
 | Day 11 | 5 programs | Complete |
-| **TOTAL** | **85 programs** | **Complete** |
+| Day 12 | 1 program | Complete |
+| **TOTAL** | **86 programs** | **Complete** |
 
 ---
 
-## Program List (All 85 programs)
+## Program List (All 86 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -234,6 +238,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 83. RecruitmentEvaluatorDemo.java - The Professional Recruitment Evaluation System
 84. MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System
 85. ComputerConfigurationDemo.java - The Customized Computer Configuration System
+86. BankConstructorOverloading.java - Bank balance display using default and parameterized constructors
 
 ---
 
