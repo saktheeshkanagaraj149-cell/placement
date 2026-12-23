@@ -119,6 +119,13 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - ManufacturingEstimatorDemo.java - Method overloading demo: shape-based manufacturing cost estimator (square, rectangle, circle)
 - ManufacturingEstimatorSwitch.java - Method overloading with switch-case shape selection and static material rate
 
+### Day 11 - Method Overloading & Constructors (5 programs) [22/12/2026]
+- TravelExpenseDemo.java - The International Travel Expense Management System (method overloading, discount calculation)
+- WarehouseStockManagement.java - The Automated Warehouse Stock Management System (overloading with arrays, object state)
+- RecruitmentEvaluatorDemo.java - The Professional Recruitment Evaluation System (overloading with primitives, objects and arrays)
+- MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System (constructor overloading and chaining)
+- ComputerConfigurationDemo.java - The Customized Computer Configuration System (constructor overloading and copy constructor)
+
 ---
 
 ## Progress Tracking
@@ -135,11 +142,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 8 | 8 programs | Complete |
 | Day 9 | 13 programs | Complete |
 | Day 10 | 4 programs | Complete |
-| **TOTAL** | **80 programs** | **Complete** |
+| Day 11 | 5 programs | Complete |
+| **TOTAL** | **85 programs** | **Complete** |
 
 ---
 
-## Program List (All 80 programs)
+## Program List (All 85 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -221,6 +229,11 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 78. StaticMethodDemo.java - Static method demo: Sample1.displayBill() called from Sample.main
 79. ManufacturingEstimatorDemo.java - Method overloading demo: shape-based manufacturing cost estimator
 80. ManufacturingEstimatorSwitch.java - Method overloading with switch-case shape selection and static material rate
+81. TravelExpenseDemo.java - The International Travel Expense Management System
+82. WarehouseStockManagement.java - The Automated Warehouse Stock Management System
+83. RecruitmentEvaluatorDemo.java - The Professional Recruitment Evaluation System
+84. MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System
+85. ComputerConfigurationDemo.java - The Customized Computer Configuration System
 
 ---
 
