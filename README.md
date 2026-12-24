@@ -138,6 +138,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - HotelReservationSystem.java - The Intelligent Hotel Reservation System (method overriding, runtime polymorphism, dynamic dispatch)
 - RenewableEnergyMonitoring.java - The Renewable Energy Monitoring System (abstraction, abstract class and methods)
 
+### Day 13 - OOP: Downcasting & Dynamic Dispatch (1 program)
+- DowncastingDemo.java - Downcasting demo: Circle reference holds a Rect object, cast back to Rect, overridden print() via dynamic dispatch
+
 ---
 
 ## Progress Tracking
@@ -156,11 +159,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 10 | 4 programs | Complete |
 | Day 11 | 5 programs | Complete |
 | Day 12 | 10 programs | Complete |
-| **TOTAL** | **95 programs** | **Complete** |
+| Day 13 | 1 program | Complete |
+| **TOTAL** | **96 programs** | **Complete** |
 
 ---
 
-## Program List (All 95 programs)
+## Program List (All 96 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -257,6 +261,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 93. DigitalWallet.java - The Secure Digital Wallet Transaction Network (encapsulation, private fields, getters, object interaction)
 94. HotelReservationSystem.java - The Intelligent Hotel Reservation System (method overriding, runtime polymorphism, dynamic dispatch)
 95. RenewableEnergyMonitoring.java - The Renewable Energy Monitoring System (abstraction, abstract class and methods)
+96. DowncastingDemo.java - Downcasting demo: Circle reference holds a Rect object, cast back to Rect, overridden print() via dynamic dispatch
 
 ---
 
