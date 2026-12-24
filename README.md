@@ -126,7 +126,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MobileSubscriptionDemo.java - The Intelligent Mobile Network Subscription System (constructor overloading and chaining)
 - ComputerConfigurationDemo.java - The Customized Computer Configuration System (constructor overloading and copy constructor)
 
-### Day 12 - OOP: Constructors, Overloading & Inheritance (7 programs)
+### Day 12 - OOP: Constructors, Overloading & Inheritance (10 programs)
 - BankConstructorOverloading.java - Bank balance display using default and parameterized constructors
 - InheritanceDemo.java - Inheritance demo: Rect extends Circle (inherited methods + own methods)
 - SuperKeywordDemo.java - super keyword demo: Rect constructor calls parent Circle constructor via super(r)
@@ -134,6 +134,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - FinalKeywordDemo.java - final class demo: cannot inherit from final Circle (compiler error documented)
 - EmployeeTransportAllowance.java - The Employee Transportation Allowance System (single inheritance, super, inherited methods)
 - StudentCertificationSystem.java - The International Student Certification System (multilevel inheritance, constructor chaining)
+- DigitalWallet.java - The Secure Digital Wallet Transaction Network (encapsulation, private fields, getters, object interaction)
+- HotelReservationSystem.java - The Intelligent Hotel Reservation System (method overriding, runtime polymorphism, dynamic dispatch)
+- RenewableEnergyMonitoring.java - The Renewable Energy Monitoring System (abstraction, abstract class and methods)
 
 ---
 
@@ -152,12 +155,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 9 | 13 programs | Complete |
 | Day 10 | 4 programs | Complete |
 | Day 11 | 5 programs | Complete |
-| Day 12 | 7 programs | Complete |
-| **TOTAL** | **92 programs** | **Complete** |
+| Day 12 | 10 programs | Complete |
+| **TOTAL** | **95 programs** | **Complete** |
 
 ---
 
-## Program List (All 92 programs)
+## Program List (All 95 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -251,6 +254,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 90. FinalKeywordDemo.java - final class demo: cannot inherit from final Circle (compiler error documented)
 91. EmployeeTransportAllowance.java - The Employee Transportation Allowance System (single inheritance, super, inherited methods)
 92. StudentCertificationSystem.java - The International Student Certification System (multilevel inheritance, constructor chaining)
+93. DigitalWallet.java - The Secure Digital Wallet Transaction Network (encapsulation, private fields, getters, object interaction)
+94. HotelReservationSystem.java - The Intelligent Hotel Reservation System (method overriding, runtime polymorphism, dynamic dispatch)
+95. RenewableEnergyMonitoring.java - The Renewable Energy Monitoring System (abstraction, abstract class and methods)
 
 ---
 
