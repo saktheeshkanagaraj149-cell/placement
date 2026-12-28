@@ -142,12 +142,13 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - DowncastingDemo.java - Downcasting demo: Circle reference holds a Rect object, cast back to Rect, overridden print() via dynamic dispatch
 - MultipleInheritanceDemo.java - Multiple inheritance via interfaces: Student implements Academic and Sports, displays academic + sports report
 
-### Day 14 - Exception Handling (5 programs)
+### Day 14 - Exception Handling (6 programs)
 - ArithmeticExceptionDemo.java - Division by zero demo: ArithmeticException thrown at runtime (input 10, 0 - stack trace documented)
 - TryCatchExceptionDemo.java - try-catch demo: handles ArithmeticException (Divide by Zero) and InputMismatchException (Input format is wrong)
 - CustomExceptionDemo.java - Custom exception demo: Add_Excep thrown via throw/throws when sum > 500
 - MarksCustomExceptionDemo.java - Marks validation with custom exception: Add_Excep thrown when a mark > 100, caught in try-catch
 - MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
+- SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
 
 ---
 
@@ -168,12 +169,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 11 | 5 programs | Complete |
 | Day 12 | 10 programs | Complete |
 | Day 13 | 2 programs | Complete |
-| Day 14 | 5 programs | Complete |
-| **TOTAL** | **102 programs** | **Complete** |
+| Day 14 | 6 programs | Complete |
+| **TOTAL** | **103 programs** | **Complete** |
 
 ---
 
-## Program List (All 102 programs)
+## Program List (All 103 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -277,6 +278,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 100. CustomExceptionDemo.java - Custom exception demo: Add_Excep thrown via throw/throws when sum > 500
 101. MarksCustomExceptionDemo.java - Marks validation with custom exception: Add_Excep thrown when a mark > 100, caught in try-catch
 102. MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
+103. SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
 
 ---
 
