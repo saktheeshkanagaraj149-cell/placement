@@ -142,8 +142,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - DowncastingDemo.java - Downcasting demo: Circle reference holds a Rect object, cast back to Rect, overridden print() via dynamic dispatch
 - MultipleInheritanceDemo.java - Multiple inheritance via interfaces: Student implements Academic and Sports, displays academic + sports report
 
-### Day 14 - Exception Handling (1 program)
+### Day 14 - Exception Handling (2 programs)
 - ArithmeticExceptionDemo.java - Division by zero demo: ArithmeticException thrown at runtime (input 10, 0 - stack trace documented)
+- TryCatchExceptionDemo.java - try-catch demo: handles ArithmeticException (Divide by Zero) and InputMismatchException (Input format is wrong)
 
 ---
 
@@ -164,12 +165,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 11 | 5 programs | Complete |
 | Day 12 | 10 programs | Complete |
 | Day 13 | 2 programs | Complete |
-| Day 14 | 1 program | Complete |
-| **TOTAL** | **98 programs** | **Complete** |
+| Day 14 | 2 programs | Complete |
+| **TOTAL** | **99 programs** | **Complete** |
 
 ---
 
-## Program List (All 98 programs)
+## Program List (All 99 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -269,6 +270,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 96. DowncastingDemo.java - Downcasting demo: Circle reference holds a Rect object, cast back to Rect, overridden print() via dynamic dispatch
 97. MultipleInheritanceDemo.java - Multiple inheritance via interfaces: Student implements Academic and Sports, displays academic + sports report
 98. ArithmeticExceptionDemo.java - Division by zero demo: ArithmeticException thrown at runtime (input 10, 0 - stack trace documented)
+99. TryCatchExceptionDemo.java - try-catch demo: handles ArithmeticException (Divide by Zero) and InputMismatchException (Input format is wrong)
 
 ---
 
