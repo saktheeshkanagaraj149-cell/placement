@@ -150,15 +150,11 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
 - SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
 
-### Day 15 - Type Casting & Wrapper Classes (3 programs)
+### Day 15 - Type Casting, Wrapper Classes, Packages & Networking (5 programs)
 - TypeCastingWrapperDemo.java - Downcasting Object to Integer/String and Integer-String conversion using valueOf() and toString()
 - UserInputArraySum.java - Sum of command-line arguments using Integer.parseInt() (args array)
 - StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
-
-### Day 16 - Packages (1 program, 2 files)
 - StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
-
-### Day 17 - Networking (Socket Programming) (1 program, 2 files)
 - Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
 
 ---
@@ -181,9 +177,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 12 | 10 programs | Complete |
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
-| Day 15 | 3 programs | Complete |
-| Day 16 | 1 program | Complete |
-| Day 17 | 1 program | Complete |
+| Day 15 | 5 programs | Complete |
 | **TOTAL** | **108 programs** | **Complete** |
 
 ---
