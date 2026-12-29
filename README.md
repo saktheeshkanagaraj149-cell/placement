@@ -150,12 +150,13 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
 - SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
 
-### Day 15 - Type Casting, Wrapper Classes, Packages & Networking (5 programs)
+### Day 15 - Type Casting, Wrapper Classes, Packages & Networking (6 programs)
 - TypeCastingWrapperDemo.java - Downcasting Object to Integer/String and Integer-String conversion using valueOf() and toString()
 - UserInputArraySum.java - Sum of command-line arguments using Integer.parseInt() (args array)
 - StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 - StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 - Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
+- chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides
 
 ---
 
@@ -177,12 +178,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 12 | 10 programs | Complete |
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
-| Day 15 | 5 programs | Complete |
-| **TOTAL** | **108 programs** | **Complete** |
+| Day 15 | 6 programs | Complete |
+| **TOTAL** | **109 programs** | **Complete** |
 
 ---
 
-## Program List (All 108 programs)
+## Program List (All 109 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -292,6 +293,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 106. StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 107. StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 108. Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
+109. chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides
 
 ---
 
