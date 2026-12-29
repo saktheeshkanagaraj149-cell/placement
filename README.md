@@ -150,6 +150,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
 - SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
 
+### Day 15 - Type Casting & Wrapper Classes (1 program)
+- TypeCastingWrapperDemo.java - Downcasting Object to Integer/String and Integer-String conversion using valueOf() and toString()
+
 ---
 
 ## Progress Tracking
@@ -170,11 +173,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 12 | 10 programs | Complete |
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
-| **TOTAL** | **103 programs** | **Complete** |
+| Day 15 | 1 program | Complete |
+| **TOTAL** | **104 programs** | **Complete** |
 
 ---
 
-## Program List (All 103 programs)
+## Program List (All 104 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -279,6 +283,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 101. MarksCustomExceptionDemo.java - Marks validation with custom exception: Add_Excep thrown when a mark > 100, caught in try-catch
 102. MachineExceptionHierarchyDemo.java - Exception hierarchy: MachineException with Temperature/Pressure/Voltage subclasses, multi-catch and finally (Cycle Closed)
 103. SensorValidationExceptionDemo.java - Sensor validation with custom exceptions Temp_valid/Press_valid/Volt_valid, static suc/fail counters and production count
+104. TypeCastingWrapperDemo.java - Downcasting Object to Integer/String and Integer-String conversion using valueOf() and toString()
 
 ---
 
