@@ -158,6 +158,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 ### Day 16 - Packages (1 program, 2 files)
 - StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 
+### Day 17 - Networking (Socket Programming) (1 program, 2 files)
+- Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
+
 ---
 
 ## Progress Tracking
@@ -180,11 +183,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 14 | 6 programs | Complete |
 | Day 15 | 3 programs | Complete |
 | Day 16 | 1 program | Complete |
-| **TOTAL** | **107 programs** | **Complete** |
+| Day 17 | 1 program | Complete |
+| **TOTAL** | **108 programs** | **Complete** |
 
 ---
 
-## Program List (All 107 programs)
+## Program List (All 108 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -293,6 +297,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 105. UserInputArraySum.java - Sum of command-line arguments using Integer.parseInt() (args array)
 106. StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 107. StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
+108. Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
 
 ---
 
