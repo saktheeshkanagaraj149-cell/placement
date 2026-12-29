@@ -155,6 +155,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - UserInputArraySum.java - Sum of command-line arguments using Integer.parseInt() (args array)
 - StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 
+### Day 16 - Packages (1 program, 2 files)
+- StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
+
 ---
 
 ## Progress Tracking
@@ -176,11 +179,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
 | Day 15 | 3 programs | Complete |
-| **TOTAL** | **106 programs** | **Complete** |
+| Day 16 | 1 program | Complete |
+| **TOTAL** | **107 programs** | **Complete** |
 
 ---
 
-## Program List (All 106 programs)
+## Program List (All 107 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -288,6 +292,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 104. TypeCastingWrapperDemo.java - Downcasting Object to Integer/String and Integer-String conversion using valueOf() and toString()
 105. UserInputArraySum.java - Sum of command-line arguments using Integer.parseInt() (args array)
 106. StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
+107. StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 
 ---
 
