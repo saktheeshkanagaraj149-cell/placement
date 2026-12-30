@@ -158,6 +158,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
 - chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides (run instructions in ChatProgram_Instructions.md)
 
+### Day 16 - Searching (1 program)
+- BinarySearchDemo.java - Binary search demo: finds key index (Found:<index>) or prints Not Found
+
 ---
 
 ## Progress Tracking
@@ -179,11 +182,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
 | Day 15 | 6 programs | Complete |
-| **TOTAL** | **109 programs** | **Complete** |
+| Day 16 | 1 program | Complete |
+| **TOTAL** | **110 programs** | **Complete** |
 
 ---
 
-## Program List (All 109 programs)
+## Program List (All 110 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -294,6 +298,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 107. StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 108. Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
 109. chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides (run instructions in ChatProgram_Instructions.md)
+110. BinarySearchDemo.java - Binary search demo: finds key index (Found:<index>) or prints Not Found
 
 ---
 
