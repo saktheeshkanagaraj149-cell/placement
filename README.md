@@ -156,7 +156,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 - StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 - Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
-- chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides
+- chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides (run instructions in ChatProgram_Instructions.md)
 
 ---
 
@@ -293,7 +293,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 106. StringToNumberObject.java - String to wrapper objects: Integer/Long from "123" and Double/Float from "45.67" via valueOf(), with getClass().getSimpleName()
 107. StudentMain.java + studentpackage/Student.java - Packages demo: Student class in studentpackage package, imported and used by StudentMain (display + Pass/Fail result)
 108. Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
-109. chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides
+109. chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides (run instructions in ChatProgram_Instructions.md)
 
 ---
 
