@@ -158,10 +158,11 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - Server.java + Client.java - Socket chat demo: ServerSocket on port 1234 and Socket client exchanging messages via DataInputStream/DataOutputStream (readUTF/writeUTF), exit to end
 - chatServer.java + chatClient.java - Fixed socket chat demo: ServerSocket/Socket on port 1711 using PrintStream/DataInputStream, "end" handling on both sides (run instructions in ChatProgram_Instructions.md)
 
-### Day 16 - Searching (3 programs)
+### Day 16 - Searching (4 programs)
 - BinarySearchDemo.java - Binary search demo: finds key index (Found:<index>) or prints Not Found
 - AutomatedProductRegistration.java - The Automated Product Registration System (search insert position / lower bound)
 - RecursiveSearchInsertPosition.java - Recursive binary search: returns key index or insert position (l when l > r)
+- HistoricalTransactionInvestigation.java - The Historical Transaction Investigation: first/last occurrence and count via modified binary search
 
 ---
 
@@ -184,12 +185,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 13 | 2 programs | Complete |
 | Day 14 | 6 programs | Complete |
 | Day 15 | 6 programs | Complete |
-| Day 16 | 3 programs | Complete |
-| **TOTAL** | **112 programs** | **Complete** |
+| Day 16 | 4 programs | Complete |
+| **TOTAL** | **113 programs** | **Complete** |
 
 ---
 
-## Program List (All 112 programs)
+## Program List (All 113 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -303,6 +304,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 110. BinarySearchDemo.java - Binary search demo: finds key index (Found:<index>) or prints Not Found
 111. AutomatedProductRegistration.java - The Automated Product Registration System (search insert position / lower bound)
 112. RecursiveSearchInsertPosition.java - Recursive binary search: returns key index or insert position (l when l > r)
+113. HistoricalTransactionInvestigation.java - The Historical Transaction Investigation: first/last occurrence and count via modified binary search
 
 ---
 
