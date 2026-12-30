@@ -164,6 +164,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - RecursiveSearchInsertPosition.java - Recursive binary search: returns key index or insert position (l when l > r)
 - HistoricalTransactionInvestigation.java - The Historical Transaction Investigation: first/last occurrence and count via modified binary search
 
+### Day 17 - Sorting (1 program)
+- SimpleBubbleSortInput.java - Bubble sort demo: sorts user-input array in ascending order by adjacent swaps
+
 ---
 
 ## Progress Tracking
@@ -186,11 +189,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 14 | 6 programs | Complete |
 | Day 15 | 6 programs | Complete |
 | Day 16 | 4 programs | Complete |
-| **TOTAL** | **113 programs** | **Complete** |
+| Day 17 | 1 program | Complete |
+| **TOTAL** | **114 programs** | **Complete** |
 
 ---
 
-## Program List (All 113 programs)
+## Program List (All 114 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -305,6 +309,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 111. AutomatedProductRegistration.java - The Automated Product Registration System (search insert position / lower bound)
 112. RecursiveSearchInsertPosition.java - Recursive binary search: returns key index or insert position (l when l > r)
 113. HistoricalTransactionInvestigation.java - The Historical Transaction Investigation: first/last occurrence and count via modified binary search
+114. SimpleBubbleSortInput.java - Bubble sort demo: sorts user-input array in ascending order by adjacent swaps
 
 ---
 
