@@ -168,9 +168,10 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - InsertionSort.java - Insertion sort demo: sorts ascending by shifting larger elements right, prints array state each pass
 - MergeTwoSortedArrays.java - Merge two sorted arrays demo: static merge() method called from main (method style like yesterday's binary search)
 
-### Day 17 - Sorting & Merging (2 programs)
+### Day 17 - Sorting & Merging (3 programs)
 - MergeSortedArraysDemo.java - Merge two sorted arrays demo: merges user-input sorted arrays (n, m first) and prints Arrays.toString(merged)
 - MergeSortDemo.java - Merge sort demo: recursive mergeSort() divides array, merge() combines sorted halves
+- MergeSortCountDemo.java - Merge sort with merge count: static mergeCount increments per merge(), sorted array built with StringBuilder
 
 ---
 
@@ -194,12 +195,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 14 | 6 programs | Complete |
 | Day 15 | 6 programs | Complete |
 | Day 16 | 8 programs | Complete |
-| Day 17 | 2 programs | Complete |
-| **TOTAL** | **119 programs** | **Complete** |
+| Day 17 | 3 programs | Complete |
+| **TOTAL** | **120 programs** | **Complete** |
 
 ---
 
-## Program List (All 119 programs)
+## Program List (All 120 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -320,6 +321,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 117. MergeTwoSortedArrays.java - Merge two sorted arrays demo: static merge() method called from main (method style like yesterday's binary search)
 118. MergeSortedArraysDemo.java - Merge two sorted arrays demo: merges user-input sorted arrays (n, m first) and prints Arrays.toString(merged)
 119. MergeSortDemo.java - Merge sort demo: recursive mergeSort() divides array, merge() combines sorted halves
+120. MergeSortCountDemo.java - Merge sort with merge count: static mergeCount increments per merge(), sorted array built with StringBuilder
 
 ---
 
