@@ -168,12 +168,13 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - InsertionSort.java - Insertion sort demo: sorts ascending by shifting larger elements right, prints array state each pass
 - MergeTwoSortedArrays.java - Merge two sorted arrays demo: static merge() method called from main (method style like yesterday's binary search)
 
-### Day 17 - Sorting & Merging (5 programs)
+### Day 17 - Sorting & Merging (6 programs)
 - MergeSortedArraysDemo.java - Merge two sorted arrays demo: merges user-input sorted arrays (n, m first) and prints Arrays.toString(merged)
 - MergeSortDemo.java - Merge sort demo: recursive mergeSort() divides array, merge() combines sorted halves
 - MergeSortCountDemo.java - Merge sort with merge count: static mergeCount increments per merge(), sorted array built with StringBuilder
 - QuickSortDemo.java - Quick sort demo: recursive quickSort() with partition() (Lomuto pivot, last element)
 - QuickSortFirstPivotDemo.java - Quick sort with first element as pivot: partition() uses arr[low] as pivot
+- QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
 
 ---
 
@@ -197,12 +198,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 14 | 6 programs | Complete |
 | Day 15 | 6 programs | Complete |
 | Day 16 | 8 programs | Complete |
-| Day 17 | 5 programs | Complete |
-| **TOTAL** | **122 programs** | **Complete** |
+| Day 17 | 6 programs | Complete |
+| **TOTAL** | **123 programs** | **Complete** |
 
 ---
 
-## Program List (All 122 programs)
+## Program List (All 123 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -326,6 +327,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 120. MergeSortCountDemo.java - Merge sort with merge count: static mergeCount increments per merge(), sorted array built with StringBuilder
 121. QuickSortDemo.java - Quick sort demo: recursive quickSort() with partition() (Lomuto pivot, last element)
 122. QuickSortFirstPivotDemo.java - Quick sort with first element as pivot: partition() uses arr[low] as pivot
+123. QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
 
 ---
 
