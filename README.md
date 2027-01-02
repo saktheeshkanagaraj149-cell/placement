@@ -176,9 +176,10 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - QuickSortFirstPivotDemo.java - Quick sort with first element as pivot: partition() uses arr[low] as pivot
 - QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
 
-### Day 18 - Linked List (2 programs)
+### Day 18 - Linked List (3 programs)
 - LinkedListInsertBegin.java - Singly linked list demo: insertBegin() inserts 5 user-input nodes at beginning, display() prints chain with ->
 - LinkedListInsertBeginEnd.java - Linked list demo: insertBegin() for 5 nodes plus insertEnd() for an optional 6th value, display() prints chain with ->
+- LinkedListInsertMid.java - Linked list demo: insertMid() at position with getSize() validation, choice switch (0 none, 1 end, 2 mid, 3 end+mid)
 
 ---
 
@@ -203,12 +204,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 15 | 6 programs | Complete |
 | Day 16 | 8 programs | Complete |
 | Day 17 | 6 programs | Complete |
-| Day 18 | 2 programs | Complete |
-| **TOTAL** | **125 programs** | **Complete** |
+| Day 18 | 3 programs | Complete |
+| **TOTAL** | **126 programs** | **Complete** |
 
 ---
 
-## Program List (All 125 programs)
+## Program List (All 126 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -335,6 +336,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 123. QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
 124. LinkedListInsertBegin.java - Singly linked list demo: insertBegin() inserts 5 user-input nodes at beginning, display() prints chain with ->
 125. LinkedListInsertBeginEnd.java - Linked list demo: insertBegin() for 5 nodes plus insertEnd() for an optional 6th value, display() prints chain with ->
+126. LinkedListInsertMid.java - Linked list demo: insertMid() at position with getSize() validation, choice switch (0 none, 1 end, 2 mid, 3 end+mid)
 
 ---
 
