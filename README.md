@@ -176,6 +176,9 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 - QuickSortFirstPivotDemo.java - Quick sort with first element as pivot: partition() uses arr[low] as pivot
 - QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
 
+### Day 18 - Linked List (1 program)
+- LinkedListInsertBegin.java - Singly linked list demo: insertBegin() inserts 5 user-input nodes at beginning, display() prints chain with ->
+
 ---
 
 ## Progress Tracking
@@ -199,11 +202,12 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 | Day 15 | 6 programs | Complete |
 | Day 16 | 8 programs | Complete |
 | Day 17 | 6 programs | Complete |
-| **TOTAL** | **123 programs** | **Complete** |
+| Day 18 | 1 program | Complete |
+| **TOTAL** | **124 programs** | **Complete** |
 
 ---
 
-## Program List (All 123 programs)
+## Program List (All 124 programs)
 
 1. Main.java - Even/Odd checker
 2. PlacementChecker.java - Even/Odd checker with descriptive class name
@@ -328,6 +332,7 @@ Homework Task Set (5 programs): The Historical Temperature Investigation, The Em
 121. QuickSortDemo.java - Quick sort demo: recursive quickSort() with partition() (Lomuto pivot, last element)
 122. QuickSortFirstPivotDemo.java - Quick sort with first element as pivot: partition() uses arr[low] as pivot
 123. QuickSortStartPivotDemo.java - Quicksort (hardcoded array) with start element as pivot: partition() uses arr[low]
+124. LinkedListInsertBegin.java - Singly linked list demo: insertBegin() inserts 5 user-input nodes at beginning, display() prints chain with ->
 
 ---
 
